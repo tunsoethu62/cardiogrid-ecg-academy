@@ -1,0 +1,3078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CardioGrid — Beginner ECG Learning Platform</title>
+  <meta name="description" content="Interactive beginner ECG learning platform with synchronized cardiac conduction, 5-step interpretation method, pathologic vs. normal waveform atlas, live rhythm simulator with calipers, and practice drills." />
+  <style id="tailwind-compiled">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.visible{visibility:visible}.invisible{visibility:hidden}.static{position:static}.fixed{position:fixed}.relative{position:relative}.m-0{margin:0}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-2\.5{height:.625rem}.h-3\.5{height:.875rem}.h-36{height:9rem}.h-44{height:11rem}.h-6{height:1.5rem}.max-h-\[540px\]{max-height:540px}.max-h-\[600px\]{max-height:600px}.w-10{width:2.5rem}.w-14{width:3.5rem}.w-2\.5{width:.625rem}.w-28{width:7rem}.w-3\.5{width:.875rem}.w-40{width:10rem}.w-44{width:11rem}.w-6{width:1.5rem}.w-full{width:100%}.min-w-0{min-width:0}.min-w-\[180px\]{min-width:180px}.min-w-\[600px\]{min-width:600px}.min-w-\[640px\]{min-width:640px}.max-w-7xl{max-width:80rem}.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.resize{resize:both}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-2\.5{-moz-column-gap:.625rem;column-gap:.625rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-\[var\(--border\)\]{border-color:var(--border)}.border-\[var\(--card-border\)\]{border-color:var(--card-border)}.bg-\[var\(--background\)\]{background-color:var(--background)}.bg-\[var\(--card\)\]{background-color:var(--card)}.bg-\[var\(--content\)\]{background-color:var(--content)}.bg-\[var\(--primary\)\]{background-color:var(--primary)}.p-0{padding:0}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pb-2{padding-bottom:.5rem}.pb-3{padding-bottom:.75rem}.pl-4{padding-left:1rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[var\(--foreground\)\]{color:var(--foreground)}.text-\[var\(--muted-foreground\)\]{color:var(--muted-foreground)}.text-\[var\(--primary-foreground\)\]{color:var(--primary-foreground)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-80{opacity:.8}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-150,.transition-colors{transition-duration:.15s}.hover\:opacity-90:hover{opacity:.9}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.disabled\:opacity-40:disabled{opacity:.4}@media (min-width:640px){.sm\:col-span-5{grid-column:span 5/span 5}.sm\:col-span-7{grid-column:span 7/span 7}.sm\:h-48{height:12rem}.sm\:w-60{width:15rem}.sm\:w-full{width:100%}.sm\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-4{padding:1rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-3{grid-column:span 3/span 3}.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-6{grid-column:span 6/span 6}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:col-span-9{grid-column:span 9/span 9}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}</style>
+  <style>
+    * { box-sizing: border-box; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    canvas { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+    canvas.caliper-dragging { touch-action: none; cursor: ew-resize !important; }
+    .tab-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .pill-active {
+      background: var(--primary) !important;
+      color: var(--primary-foreground) !important;
+      border-color: var(--primary) !important;
+    }
+    input[type="range"] { accent-color: var(--primary); }
+    body[data-theme="light"] {
+      --background: #f4f6f9;
+      --content: #eef2f6;
+      --card: #ffffff;
+      --sidebar: #f1f5f9;
+      --border: #d8e0ea;
+      --card-border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --primary: #be123c;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #1e293b;
+      --success: #15803d;
+      --warning: #b45309;
+      --error: #dc2626;
+      color-scheme: light;
+    }
+    body[data-theme="dark"] {
+      --background: #0b111a;
+      --content: #111926;
+      --card: #162030;
+      --sidebar: #111926;
+      --border: #263449;
+      --card-border: #223044;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --primary: #e11d48;
+      --primary-foreground: #ffffff;
+      --secondary: #223044;
+      --secondary-foreground: #e2e8f0;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #f87171;
+      color-scheme: dark;
+    }
+  </style>
+<style>
+    :root {
+      --background: #f4f6f9; --content: #eef2f6; --card: #ffffff; --sidebar: #f1f5f9;
+      --border: #d8e0ea; --card-border: #e2e8f0;
+      --foreground: #0f172a; --muted-foreground: #475569;
+      --primary: #be123c; --primary-foreground: #ffffff;
+      --secondary: #e2e8f0; --secondary-foreground: #1e293b;
+      --success: #15803d; --warning: #b45309; --error: #dc2626;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 transition-colors duration-150">
+  <div class="max-w-7xl mx-auto px-3 sm:px-5 py-3 sm:py-5 space-y-4">
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 sm:p-4 flex flex-col gap-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12h4l2.2-5 3.6 10 2.4-6 1.8 1h6"/>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+              <h1 class="text-base sm:text-lg font-bold tracking-tight leading-tight truncate">CardioGrid — ECG Academy for Beginners</h1>
+              <span class="px-2 py-0.5 rounded-md border border-[var(--border)] bg-[var(--content)] text-xs font-medium text-[var(--muted-foreground)]">Developed by Soe Thu Tun</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Standard Lead II Calibration: 25 mm/s · 10 mm/mV · Educational simulation only (not for clinical diagnosis)</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <button id="uiThemeToggle" type="button" aria-label="Toggle dark or light theme" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium flex items-center gap-1.5 hover:opacity-90 transition">
+            <svg id="uiThemeIconSun" class="w-3.5 h-3.5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg id="uiThemeIconMoon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <span id="uiThemeLabel">Theme: Light</span>
+          </button>
+          <button id="globalDisplayToggle" type="button" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium flex items-center gap-1.5 hover:opacity-90 transition">
+            <span id="globalDisplayDot" class="w-2.5 h-2.5 rounded-full inline-block" style="background:#e11d48"></span>
+            <span id="globalDisplayLabel">Strip: Pink ECG Paper</span>
+          </button>
+          <div class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-mono tabular-nums">
+            Mastery: <strong id="globalMasteryText">0%</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary 5-Module Navigation -->
+      <nav aria-label="Learning Modules" class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap no-scrollbar pt-1 border-t border-[var(--card-border)]">
+        <button type="button" data-tab="basics" aria-selected="true" class="tab-btn px-3 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium transition shrink-0">
+          1. Basics &amp; Grid
+        </button>
+        <button type="button" data-tab="steps" aria-selected="false" class="tab-btn px-3 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium transition shrink-0">
+          2. 5-Step Method
+        </button>
+        <button type="button" data-tab="pathology" aria-selected="false" class="tab-btn px-3 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium transition shrink-0">
+          3. Pathologic vs. Normal (21)
+        </button>
+        <button type="button" data-tab="rhythm" aria-selected="false" class="tab-btn px-3 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium transition shrink-0">
+          4. Live Rhythm Lab (17)
+        </button>
+        <button type="button" data-tab="quiz" aria-selected="false" class="tab-btn px-3 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-medium transition shrink-0">
+          5. Practice &amp; Drills
+        </button>
+      </nav>
+    </header>
+
+    <!-- MODULE 1: BASICS & GRID EXPLORER -->
+    <section id="panel-basics" class="space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Heart Conduction SVG + Synced Single Beat -->
+        <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-sm sm:text-base font-semibold">Synchronized Heart Conduction &amp; Single-Beat Waveform</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Watch electrical impulses travel from SA node to Purkinje fibers and draw each wave.</p>
+            </div>
+            <div class="flex items-center gap-1.5 text-xs">
+              <button id="beatPlayBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">Pause</button>
+              <button id="beatSpeedBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-mono">0.3× Slow</button>
+            </div>
+          </div>
+
+          <!-- Segment Filter Pills -->
+          <div id="segmentPills" class="flex flex-wrap gap-1.5 text-xs"></div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+            <!-- Schematic Heart Conduction SVG -->
+            <div class="sm:col-span-5 flex flex-col items-center justify-center p-2 rounded-lg border border-[var(--card-border)] bg-[var(--content)]">
+              <svg id="heartSvg" viewBox="0 0 220 230" class="w-44 h-44 sm:w-full sm:h-48">
+                <!-- Heart Chambers Outline -->
+                <path d="M110 212 C52 175 24 132 28 84 C30 52 55 34 80 38 C96 40 105 50 110 58 C115 50 124 40 140 38 C165 34 190 52 192 84 C196 132 168 175 110 212 Z" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="3"/>
+                <!-- Atrial-Ventricular Septal Ring -->
+                <line x1="36" y1="102" x2="184" y2="102" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="4 3" stroke-width="1.5"/>
+                <line x1="110" y1="58" x2="110" y2="205" stroke="currentColor" stroke-opacity="0.18" stroke-width="2"/>
+                <text x="54" y="64" font-size="12" fill="currentColor" opacity="0.55">RA</text>
+                <text x="150" y="64" font-size="12" fill="currentColor" opacity="0.55">LA</text>
+                <text x="58" y="155" font-size="12" fill="currentColor" opacity="0.55">RV</text>
+                <text x="146" y="155" font-size="12" fill="currentColor" opacity="0.55">LV</text>
+
+                <!-- Conduction Pathways -->
+                <g id="cond-atria" opacity="0.3" stroke="#f59e0b" stroke-width="3" fill="none" stroke-linecap="round">
+                  <path d="M68 58 Q88 78 106 98"/>
+                  <path d="M68 58 Q112 48 148 68"/>
+                  <path d="M68 58 Q56 80 74 96"/>
+                </g>
+                <circle id="cond-sa" cx="68" cy="58" r="7" fill="#f59e0b" opacity="0.45"/>
+                <circle id="cond-av" cx="108" cy="100" r="7" fill="#3b82f6" opacity="0.35"/>
+                <g id="cond-his-purkinje" opacity="0.3" stroke="#ef4444" stroke-width="3.2" fill="none" stroke-linecap="round">
+                  <path d="M108 106 L110 124"/>
+                  <path d="M110 124 Q92 152 72 184 Q50 166 46 132"/>
+                  <path d="M110 124 Q128 152 148 184 Q172 164 174 128"/>
+                </g>
+                <g id="cond-repol" opacity="0" stroke="#10b981" stroke-width="4" fill="none" stroke-dasharray="5 4">
+                  <path d="M44 132 C50 176 82 198 110 206 C138 198 170 176 176 132"/>
+                </g>
+                <!-- Labels (12px min) -->
+                <text x="36" y="45" font-size="12" font-weight="600" fill="#f59e0b">SA Node</text>
+                <text x="118" y="97" font-size="12" font-weight="600" fill="#3b82f6">AV Node</text>
+                <text x="64" y="224" font-size="12" font-weight="600" fill="#ef4444">His–Purkinje</text>
+              </svg>
+              <div id="conductionPhaseBadge" class="text-xs font-semibold text-center px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)] w-full">
+                SA Node &amp; Atrial Depolarization
+              </div>
+            </div>
+
+            <!-- Magnified Single-Beat Canvas -->
+            <div class="sm:col-span-7 space-y-2">
+              <div class="rounded-lg overflow-hidden border border-[var(--border)]">
+                <canvas id="singleBeatCanvas" class="w-full block" height="215"></canvas>
+              </div>
+              <label class="flex items-center gap-2 text-xs text-[var(--muted-foreground)]">
+                <span class="shrink-0">Cycle Scrub:</span>
+                <input id="beatScrub" type="range" min="0" max="100" value="15" class="w-full" />
+                <span id="beatTimeLabel" class="font-mono tabular-nums w-14 text-right text-[var(--foreground)]">0.12 s</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Selected Segment Explanation Box -->
+          <div id="segmentDetailCard" class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] text-xs space-y-1.5"></div>
+        </div>
+
+        <!-- Right Column: ECG Grid Paper Anatomy & 300-Rule Interactive Ruler -->
+        <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+          <div>
+            <h2 class="text-sm sm:text-base font-semibold">How ECG Grid Paper Works</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Horizontal axis = <strong>Time</strong> (at 25 mm/s). Vertical axis = <strong>Voltage</strong> (at 10 mm/mV).</p>
+          </div>
+
+          <!-- Visual Zoomed Large Box SVG -->
+          <div class="flex flex-col sm:flex-row items-center gap-3 p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)]">
+            <svg viewBox="0 0 175 165" class="w-40 h-36 shrink-0">
+              <rect x="25" y="15" width="110" height="110" fill="#fff7f7" stroke="#e06c75" stroke-width="2.2"/>
+              <g stroke="#f4b8be" stroke-width="1">
+                <line x1="47" y1="15" x2="47" y2="125"/><line x1="69" y1="15" x2="69" y2="125"/>
+                <line x1="91" y1="15" x2="91" y2="125"/><line x1="113" y1="15" x2="113" y2="125"/>
+                <line x1="25" y1="37" x2="135" y2="37"/><line x1="25" y1="59" x2="135" y2="59"/>
+                <line x1="25" y1="81" x2="135" y2="81"/><line x1="25" y1="103" x2="135" y2="103"/>
+              </g>
+              <!-- Highlight 1 Small Box -->
+              <rect x="25" y="103" width="22" height="22" fill="#e11d48" fill-opacity="0.28" stroke="#be123c" stroke-width="1.8"/>
+              <text x="80" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">1 Large = 0.20 s (5 mm)</text>
+              <text x="80" y="158" text-anchor="middle" font-size="12" fill="#e11d48" font-weight="600">1 Small = 0.04 s · 0.1 mV</text>
+              <text x="142" y="74" font-size="12" font-weight="600" fill="currentColor">0.5 mV</text>
+            </svg>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2 rounded bg-[var(--card)] border border-[var(--border)]">
+                <strong>1 Small Box (1 mm):</strong> <span class="font-mono">0.04 s (40 ms)</span> wide × <span class="font-mono">0.1 mV</span> tall
+              </div>
+              <div class="p-2 rounded bg-[var(--card)] border border-[var(--border)]">
+                <strong>1 Large Box (5×5):</strong> <span class="font-mono">0.20 s (200 ms)</span> wide × <span class="font-mono">0.5 mV</span> tall
+              </div>
+              <div class="p-2 rounded bg-[var(--card)] border border-[var(--border)]">
+                <strong>5 Large Boxes:</strong> <span class="font-mono">1.00 second</span> · <strong>30 Large Boxes:</strong> <span class="font-mono">6.0 s strip</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 300-Rule & 1500-Rule Explorer -->
+          <div class="space-y-2.5 pt-2 border-t border-[var(--card-border)]">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-xs sm:text-sm font-semibold">Interactive 300 / 1500 Heart Rate Ruler</h3>
+              <span id="rulerRateReadout" class="px-2.5 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-mono font-bold">75 BPM</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Slide the distance between two R-waves (R–R interval) to see the classic <strong>300 – 150 – 100 – 75 – 60 – 50</strong> large-box sequence:</p>
+            <div class="rounded-lg overflow-hidden border border-[var(--border)]">
+              <canvas id="rulerCanvas" class="w-full block" height="120"></canvas>
+            </div>
+            <label class="flex items-center gap-2 text-xs">
+              <span class="text-[var(--muted-foreground)] shrink-0">R–R Boxes:</span>
+              <input id="rulerBoxesSlider" type="range" min="5" max="32" step="1" value="20" class="w-full" />
+              <span id="rulerBoxesText" class="font-mono tabular-nums shrink-0">20 small (4.0 large)</span>
+            </label>
+            <div id="rulerFormulaBox" class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs font-mono"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 2: GUIDED 5-STEP INTERPRETATION METHOD -->
+    <section id="panel-steps" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-semibold">The Systematic 5-Step ECG Checklist</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Never memorize squiggles—run these exact 5 steps in order on every single strip so you never miss subtle blocks or ischemia.</p>
+          </div>
+          <div class="text-xs font-mono px-3 py-1 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+            Steps Completed: <strong id="stepsProgressLabel">0 / 5</strong>
+          </div>
+        </div>
+
+        <!-- Step Selector Bar -->
+        <div id="stepSelectorBar" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
+
+        <!-- Active Step Lesson + Hands-On Strip Exercise -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 pt-2 border-t border-[var(--card-border)]">
+          <div id="stepLessonContent" class="lg:col-span-6 space-y-3 text-xs sm:text-sm"></div>
+          <div class="lg:col-span-6 space-y-3">
+            <div class="p-3.5 rounded-xl border border-[var(--border)] bg-[var(--content)] space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span id="stepDemoTitle" class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Live Interactive Strip Check</span>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">6.0 s Lead II Strip</span>
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[var(--border)] overflow-x-auto">
+                <canvas id="stepDemoCanvas" class="w-full block min-w-[600px]" height="150"></canvas>
+              </div>
+              <div id="stepMiniQuizBox" class="space-y-2 text-xs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 3: PATHOLOGIC ANOMALIES VS. NORMAL COUNTERPARTS -->
+    <section id="panel-pathology" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-sm sm:text-base font-semibold">Pathologic Anomalies vs. Normal Counterparts (21 High-Yield Patterns)</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Compare every abnormal P, PR, QRS, ST, T/QT, and electrolyte morphology directly against a Normal Lead II beat at identical scale.</p>
+          </div>
+          <div class="flex items-center gap-2 text-xs">
+            <span class="font-mono px-2.5 py-1 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              Reviewed: <strong id="pathReviewedCount">0 / 21</strong>
+            </span>
+          </div>
+        </div>
+
+        <!-- Category Filters & Search -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div id="pathCategoryBar" class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap no-scrollbar text-xs"></div>
+          <input id="pathSearchInput" type="search" placeholder="Search anomaly (e.g. STEMI, WPW, K+)..." class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs w-full sm:w-60 focus:outline-none" />
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Left Roster of 21 Pathologic Anomalies -->
+        <div class="lg:col-span-4 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 space-y-2 max-h-[540px] overflow-y-auto">
+          <div id="pathListContainer" class="space-y-1.5"></div>
+        </div>
+
+        <!-- Right Visual Comparator (Normal vs. Pathologic) -->
+        <div class="lg:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="pathDetailBadge" class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--content)] border border-[var(--border)]"></span>
+                <span id="pathUrgencyBadge" class="px-2 py-0.5 rounded text-xs font-semibold"></span>
+              </div>
+              <h3 id="pathDetailTitle" class="text-base font-bold mt-1"></h3>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5 text-xs">
+              <button id="pathModeSideBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium pill-active">Side-by-Side</button>
+              <button id="pathModeOverlayBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Ghost Overlay</button>
+              <button id="pathMarkReviewedBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Mark Reviewed</button>
+            </div>
+          </div>
+
+          <!-- Optional Hyperkalemia Progression Bar (shown only for Hyperkalemia) -->
+          <div id="hyperKProgressionBar" class="hidden p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-semibold">Hyperkalemia Severity Progression:</span>
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" data-hk="1" class="hk-btn px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] font-mono">K+ 6.0: Peaked T</button>
+              <button type="button" data-hk="2" class="hk-btn px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] font-mono">K+ 7.5: Flat P + Wide QRS</button>
+              <button type="button" data-hk="3" class="hk-btn px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] font-mono">K+ &gt;8.5: Sine Wave</button>
+            </div>
+          </div>
+
+          <!-- Dual Side-by-Side or Ghost Overlay Canvas Area -->
+          <div id="pathSideBySideWrap" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-xs px-1">
+                <span class="font-semibold text-[var(--muted-foreground)]">NORMAL COUNTERPART (Lead II)</span>
+                <span id="pathNormalRefMetric" class="font-mono text-[var(--muted-foreground)]"></span>
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[var(--border)]">
+                <canvas id="pathNormalCanvas" class="w-full block" height="195"></canvas>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-xs px-1">
+                <span class="font-semibold" style="color:var(--error)">PATHOLOGIC ANOMALY</span>
+                <span id="pathAbnRefMetric" class="font-mono font-semibold"></span>
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[var(--border)]">
+                <canvas id="pathAbnormalCanvas" class="w-full block" height="195"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div id="pathOverlayWrap" class="hidden space-y-1">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs px-1">
+              <span class="font-semibold">DIRECT SUPERIMPOSED COMPARISON (Identical Time &amp; Millivolt Grid)</span>
+              <span class="font-mono text-[var(--muted-foreground)]">Dashed = Normal Counterpart · Bold Solid = Pathologic Anomaly</span>
+            </div>
+            <div class="rounded-lg overflow-hidden border border-[var(--border)]">
+              <canvas id="pathOverlayCanvas" class="w-full block" height="215"></canvas>
+            </div>
+          </div>
+
+          <!-- Clinical Breakdown Grid -->
+          <div id="pathClinicalCards" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 4: LIVE RHYTHM SIMULATOR & ARRHYTHMIA LAB -->
+    <section id="panel-rhythm" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Rhythm Library Selector -->
+        <div class="lg:col-span-3 bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 space-y-2 max-h-[600px] overflow-y-auto">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] px-1">17 Lead II Rhythms</div>
+          <div id="rhythmListContainer" class="space-y-2"></div>
+        </div>
+
+        <!-- Live Strip Simulator + Digital Calipers + 5-Step Analysis -->
+        <div class="lg:col-span-9 space-y-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+            <!-- Top Control & Vitals Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)]">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h2 id="rhythmTitle" class="text-base font-bold">Normal Sinus Rhythm</h2>
+                  <span id="rhythmTagBadge" class="px-2 py-0.5 rounded text-xs font-semibold"></span>
+                </div>
+                <p id="rhythmSubtitle" class="text-xs text-[var(--muted-foreground)]"></p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-right font-mono">
+                  <div class="text-xs text-[var(--muted-foreground)] leading-none">HR (BPM)</div>
+                  <div id="rhythmLiveBpmReadout" class="text-lg font-bold leading-tight tabular-nums" style="color:var(--success)">75</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Strip Toolbar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button id="rhythmPlayBtn" type="button" class="px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">Pause Strip</button>
+                <button id="rhythmCaliperBtn" type="button" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Digital Calipers: OFF</button>
+                <button id="rhythmLabelsBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium pill-active">Wave Labels: ON</button>
+                <button id="rhythmCompareNormalBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Compare Normal Sinus</button>
+                <button id="rhythmAudioBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Beep: Muted</button>
+              </div>
+              <label id="rhythmBpmControlWrap" class="flex items-center gap-2 min-w-[180px]">
+                <span class="text-[var(--muted-foreground)] shrink-0">Rate:</span>
+                <input id="rhythmBpmSlider" type="range" min="60" max="100" value="75" class="w-28" />
+                <span id="rhythmBpmSliderLabel" class="font-mono tabular-nums w-14">75 BPM</span>
+              </label>
+            </div>
+
+            <!-- Optional Normal Sinus Split Reference Strip -->
+            <div id="rhythmNormalSplitWrap" class="hidden space-y-1">
+              <div class="flex items-center justify-between text-xs px-1">
+                <span class="font-semibold text-[var(--muted-foreground)]">REFERENCE: Normal Sinus Rhythm (75 BPM · Regular · 1:1 P-waves · PR 0.16 s · QRS 0.08 s)</span>
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[var(--border)] overflow-x-auto">
+                <canvas id="rhythmNormalRefCanvas" class="w-full block min-w-[640px]" height="115"></canvas>
+              </div>
+            </div>
+
+            <!-- Main 6-Second Rhythm Strip Canvas -->
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center justify-between text-xs px-1 text-[var(--muted-foreground)]">
+                <span>Lead II · 25 mm/s · 10 mm/mV · 6.0-Second Window (30 Large Boxes)</span>
+                <span id="caliperReadoutInline" class="font-mono font-semibold text-[var(--foreground)]"></span>
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[var(--border)] overflow-x-auto">
+                <canvas id="rhythmMainCanvas" class="w-full block min-w-[640px]" height="190"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Systematic 5-Step Breakdown + Clinical Action -->
+          <div id="rhythmBreakdownCard" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 text-xs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 5: PRACTICE QUIZZES & STRIP DRILLS -->
+    <section id="panel-quiz" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--card-border)]">
+          <div class="flex flex-wrap items-center gap-1.5 text-xs">
+            <button type="button" data-qmode="guided" class="qmode-btn px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium pill-active">
+              Mode A: Guided 5-Step Coach
+            </button>
+            <button type="button" data-qmode="rapid" class="qmode-btn px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">
+              Mode B: Rapid Strip Drill
+            </button>
+            <button type="button" data-qmode="pathology" class="qmode-btn px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">
+              Mode C: Pathology vs. Normal Spotter
+            </button>
+          </div>
+          <div class="flex items-center gap-2 text-xs font-mono">
+            <span class="px-2.5 py-1 rounded bg-[var(--content)] border border-[var(--border)]">Score: <strong id="quizScoreText">0 / 0</strong></span>
+            <span class="px-2.5 py-1 rounded bg-[var(--content)] border border-[var(--border)]">Streak: <strong id="quizStreakText">0</strong></span>
+          </div>
+        </div>
+
+        <!-- Quiz Canvas Toolbar -->
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span id="quizPromptHeader" class="font-semibold text-sm">Analyze this unlabeled 6-second Lead II strip:</span>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button id="quizPauseBtn" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Pause / Play</button>
+            <button id="quizCaliperBtn" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium">Calipers: OFF</button>
+            <button id="quizNextBtn" type="button" class="px-3 py-1 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">New Case →</button>
+          </div>
+        </div>
+
+        <div id="quizCaliperReadout" class="hidden px-3 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs font-mono"></div>
+
+        <!-- Unlabeled Quiz Strip / Beat Canvas -->
+        <div class="rounded-lg overflow-hidden border border-[var(--border)] overflow-x-auto">
+          <canvas id="quizCanvas" class="w-full block min-w-[600px]" height="190"></canvas>
+        </div>
+
+        <!-- Interactive Question Controls & Feedback -->
+        <div id="quizInteractionArea" class="space-y-3 text-xs sm:text-sm"></div>
+        <div id="quizFeedbackArea" class="hidden p-3.5 rounded-xl border border-[var(--border)] bg-[var(--content)] space-y-2 text-xs"></div>
+      </div>
+    </section>
+
+    <!-- Footer Attribution -->
+    <footer class="bg-[var(--card)] border border-[var(--border)] rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+      <span class="font-medium text-[var(--foreground)]">Developed by Soe Thu Tun</span>
+      <span>CardioGrid ECG Academy · Educational simulation only (not for clinical diagnosis)</span>
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. PERSISTENT STATE & PHYSIOLOGICAL WAVEFORM ENGINE
+    // =========================================================================
+    const STORAGE_KEY = 'cardiogrid_beginner_progress_v1';
+    const savedState = (() => {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch { return {}; }
+    })();
+
+    const state = {
+      activeTab: 'basics',
+      uiTheme: savedState.uiTheme || null, // null = inherit host until toggled, or 'light' | 'dark'
+      monitorMode: false, // false = Pink ECG Paper, true = Dark Bedside Monitor
+      // Module 1
+      beatPlaying: true,
+      beatSlow: true,
+      beatPhase: 0.15, // 0..1 of 0.80s cycle
+      selectedSegment: 'p',
+      rulerSmallBoxes: 20,
+      // Module 2
+      activeStepIdx: 0,
+      completedSteps: savedState.completedSteps || {},
+      // Module 3
+      pathCategory: 'all',
+      pathSearch: '',
+      selectedPathId: 'stemi_tombstone',
+      pathCompareMode: 'side', // 'side' | 'overlay'
+      reviewedPathology: savedState.reviewedPathology || {},
+      hyperKStage: 1, // 1=Peaked T, 2=Wide QRS/Flat P, 3=Sine Wave
+      // Module 4
+      selectedRhythmId: 'nsr',
+      rhythmBpm: 75,
+      rhythmPlaying: true,
+      rhythmTimeOffset: 12.0,
+      showWaveLabels: true,
+      compareNormalSplit: false,
+      audioBeep: false,
+      calipersOn: false,
+      caliper1Sec: 1.18,
+      caliper2Sec: 1.98,
+      draggingCaliper: null,
+      // Module 5
+      quizMode: 'guided', // 'guided' | 'rapid' | 'pathology'
+      quizPaused: false,
+      quizCalipersOn: false,
+      quizC1: 1.0,
+      quizC2: 1.8,
+      quizQuestion: null,
+      quizGuidedAnswers: { rate: null, rhythm: null, qrs: null, dx: null },
+      quizSubmitted: false,
+      quizScore: savedState.quizScore || 0,
+      quizTotal: savedState.quizTotal || 0,
+      quizStreak: savedState.quizStreak || 0
+    };
+
+    function persistProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          uiTheme: state.uiTheme,
+          completedSteps: state.completedSteps,
+          reviewedPathology: state.reviewedPathology,
+          quizScore: state.quizScore,
+          quizTotal: state.quizTotal,
+          quizStreak: state.quizStreak
+        }));
+      } catch {}
+      updateMasteryBadge();
+    }
+
+    // Asymmetric Gaussian primitive (physiological wave synthesis)
+    function asymGauss(t, mu, sigmaL, sigmaR, amp) {
+      const d = t - mu;
+      const s = d < 0 ? sigmaL : sigmaR;
+      const x = d / s;
+      if (Math.abs(x) > 4.6) return 0;
+      return amp * Math.exp(-0.5 * x * x);
+    }
+
+    // Smooth raised plateau for ST elevation / depression / PR shift
+    function smoothPlateau(t, t1, t2, rise, fall, amp) {
+      if (t < t1 - rise * 3 || t > t2 + fall * 3) return 0;
+      const up = 0.5 * (1 + Math.tanh((t - t1) / Math.max(0.004, rise)));
+      const dn = 0.5 * (1 - Math.tanh((t - t2) / Math.max(0.004, fall)));
+      return amp * up * dn;
+    }
+
+    // Standard Normal Lead II Beat (t in seconds from beat start 0..0.78s, returns mV)
+    function sampleNormalBeat(t, opts = {}) {
+      const pr = opts.pr !== undefined ? opts.pr : 0.16; // P onset at 0.03s -> QRS onset at 0.03 + pr
+      const pOnset = 0.03;
+      const qrsOnset = pOnset + pr;
+      let v = 0;
+      // P wave (smooth upright, <0.12s, +0.16 mV)
+      if (!opts.noP) {
+        const pPol = opts.pPolarity !== undefined ? opts.pPolarity : 1;
+        v += asymGauss(t, pOnset + 0.045, 0.019, 0.020, 0.16 * pPol);
+      }
+      if (opts.droppedQrs) return v;
+      // Narrow QRS (~0.08s)
+      const qScale = opts.qrsScale !== undefined ? opts.qrsScale : 1.0;
+      v += asymGauss(t, qrsOnset + 0.012, 0.005, 0.006, -0.09 * qScale); // septal q
+      v += asymGauss(t, qrsOnset + 0.034, 0.009, 0.010, 1.15 * qScale);  // tall R
+      v += asymGauss(t, qrsOnset + 0.058, 0.008, 0.009, -0.24 * qScale); // crisp S
+      // Asymmetric upright T wave
+      const tShift = opts.tShift || 0;
+      v += asymGauss(t, qrsOnset + 0.235 + tShift, 0.046, 0.033, 0.31 * (opts.tScale !== undefined ? opts.tScale : 1));
+      return v;
+    }
+
+    // Wide Ventricular / PVC / VTach / Escape Complex
+    function sampleWideVentricularBeat(t, qrsOnset = 0.06, polarity = 1, ampScale = 1.0) {
+      let v = 0;
+      v += asymGauss(t, qrsOnset + 0.045, 0.024, 0.028, 1.38 * polarity * ampScale);
+      v += asymGauss(t, qrsOnset + 0.082, 0.018, 0.022, 0.45 * polarity * ampScale); // notch
+      v += asymGauss(t, qrsOnset + 0.125, 0.018, 0.024, -0.52 * polarity * ampScale);
+      // Discordant ST-T wave (opposite polarity to main QRS deflection)
+      v += smoothPlateau(t, qrsOnset + 0.13, qrsOnset + 0.25, 0.025, 0.035, -0.20 * polarity * ampScale);
+      v += asymGauss(t, qrsOnset + 0.28, 0.050, 0.040, -0.44 * polarity * ampScale);
+      return v;
+    }
+
+    // =========================================================================
+    // 2. HIGH-DPI ECG GRID & TRACE RENDERER (Paper & Bedside Monitor Modes)
+    // =========================================================================
+    function setupHiDPICanvas(canvas, cssHeight) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+      const rect = canvas.getBoundingClientRect();
+      const cssWidth = Math.max(260, Math.floor(rect.width || canvas.clientWidth || 640));
+      const targetW = Math.floor(cssWidth * dpr);
+      const targetH = Math.floor(cssHeight * dpr);
+      if (canvas.width !== targetW || canvas.height !== targetH) {
+        canvas.width = targetW;
+        canvas.height = targetH;
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      return { ctx, w: cssWidth, h: cssHeight };
+    }
+
+    function drawEcgGrid(ctx, w, h, pxPerMm, monitorMode, originX = 0, baselineY = h * 0.62) {
+      ctx.save();
+      if (monitorMode) {
+        ctx.fillStyle = '#07120e';
+        ctx.fillRect(0, 0, w, h);
+        // Subtle phosphor grid
+        const smallPx = pxPerMm;
+        ctx.lineWidth = 0.6;
+        ctx.strokeStyle = 'rgba(34, 197, 94, 0.08)';
+        ctx.beginPath();
+        for (let x = originX % smallPx; x <= w; x += smallPx) { ctx.moveTo(x, 0); ctx.lineTo(x, h); }
+        for (let y = baselineY % smallPx; y <= h; y += smallPx) { ctx.moveTo(0, y); ctx.lineTo(w, y); }
+        ctx.stroke();
+
+        const largePx = pxPerMm * 5;
+        ctx.lineWidth = 1.0;
+        ctx.strokeStyle = 'rgba(34, 197, 94, 0.20)';
+        ctx.beginPath();
+        const startLX = originX - Math.floor(originX / largePx) * largePx;
+        for (let x = startLX; x <= w; x += largePx) { ctx.moveTo(x, 0); ctx.lineTo(x, h); }
+        const startLY = baselineY - Math.floor(baselineY / largePx) * largePx;
+        for (let y = startLY; y <= h; y += largePx) { ctx.moveTo(0, y); ctx.lineTo(w, y); }
+        ctx.stroke();
+      } else {
+        ctx.fillStyle = '#fffafb';
+        ctx.fillRect(0, 0, w, h);
+        const smallPx = pxPerMm;
+        ctx.lineWidth = 0.65;
+        ctx.strokeStyle = '#fbd5da';
+        ctx.beginPath();
+        for (let x = originX % smallPx; x <= w; x += smallPx) { ctx.moveTo(x, 0); ctx.lineTo(x, h); }
+        for (let y = baselineY % smallPx; y <= h; y += smallPx) { ctx.moveTo(0, y); ctx.lineTo(w, y); }
+        ctx.stroke();
+
+        const largePx = pxPerMm * 5;
+        ctx.lineWidth = 1.15;
+        ctx.strokeStyle = '#f09aa6';
+        ctx.beginPath();
+        const startLX = originX - Math.floor(originX / largePx) * largePx;
+        for (let x = startLX; x <= w; x += largePx) { ctx.moveTo(x, 0); ctx.lineTo(x, h); }
+        const startLY = baselineY - Math.floor(baselineY / largePx) * largePx;
+        for (let y = startLY; y <= h; y += largePx) { ctx.moveTo(0, y); ctx.lineTo(w, y); }
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    // Draw standard 1 mV (10 mm tall, 5 mm wide) calibration pulse
+    function drawCalibrationPulse(ctx, startX, baselineY, pxPerMm, monitorMode) {
+      ctx.save();
+      ctx.strokeStyle = monitorMode ? '#4ade80' : '#111827';
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      const w5 = 5 * pxPerMm;
+      const h10 = 10 * pxPerMm;
+      ctx.moveTo(startX, baselineY);
+      ctx.lineTo(startX + 1.5 * pxPerMm, baselineY);
+      ctx.lineTo(startX + 1.5 * pxPerMm, baselineY - h10);
+      ctx.lineTo(startX + 1.5 * pxPerMm + w5, baselineY - h10);
+      ctx.lineTo(startX + 1.5 * pxPerMm + w5, baselineY);
+      ctx.lineTo(startX + 8 * pxPerMm, baselineY);
+      ctx.stroke();
+      ctx.fillStyle = monitorMode ? '#86efac' : '#4b5563';
+      ctx.font = '600 12px ui-monospace, monospace';
+      ctx.fillText('1mV', startX + 1.2 * pxPerMm, baselineY + 14);
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // 3. MODULE 1 DATA & RENDERING (BASICS & GRID EXPLORER)
+    // =========================================================================
+    const SEGMENTS_INFO = [
+      {
+        id: 'p', label: 'P Wave', range: [0.025, 0.12], color: '#f59e0b', heartGroup: 'atria',
+        phaseTitle: 'SA Node Firing & Atrial Depolarization',
+        normal: 'Duration < 0.12 s (< 3 small boxes) · Amplitude < 2.5 mm (0.25 mV) · Upright & smooth in Lead II',
+        meaning: 'The SA node (natural pacemaker in the right atrium) fires, spreading depolarization across right & left atria to trigger atrial contraction.',
+        pearl: 'Tall peaked P (>2.5 mm) = Right Atrial Enlargement (P pulmonale). Wide notched P (>0.12 s) = Left Atrial Enlargement (P mitrale). Absent P + irregular baseline = Atrial Fibrillation.'
+      },
+      {
+        id: 'pr', label: 'PR Interval', range: [0.03, 0.19], color: '#3b82f6', heartGroup: 'av',
+        phaseTitle: 'Atrial Onset through AV Node Delay',
+        normal: '0.12 – 0.20 s (3 to 5 small boxes, or up to 1 large box)',
+        meaning: 'Measured from the START of the P wave to the START of the QRS complex. The flat PR segment reflects the intentional ~0.10 s pause inside the AV node so ventricles can fill with blood.',
+        pearl: 'Short PR (<0.12 s) suggests an accessory bypass tract (WPW Delta wave) or junctional origin. Long PR (>0.20 s) = AV nodal conduction block.'
+      },
+      {
+        id: 'qrs', label: 'QRS Complex', range: [0.19, 0.275], color: '#ef4444', heartGroup: 'ventricles',
+        phaseTitle: 'Rapid Ventricular Depolarization (His–Purkinje)',
+        normal: 'Duration < 0.12 s (< 3 small boxes, typically 0.06–0.10 s)',
+        meaning: 'Q = first downward deflection; R = first upward spike; S = downward wave after R. Because the His-Purkinje highway conducts rapidly to both ventricles simultaneously, a normal QRS is razor-narrow.',
+        pearl: 'Wide QRS (≥ 0.12 s / ≥ 3 small boxes) means depolarization travelled slowly cell-to-cell outside the normal highway: think Bundle Branch Block, Ventricular rhythm (PVC / VTach), Paced beat, or Hyperkalemia.'
+      },
+      {
+        id: 'st', label: 'ST Segment', range: [0.275, 0.36], color: '#8b5cf6', heartGroup: 'plateau',
+        phaseTitle: 'Ventricular Plateau Phase (Isoelectric)',
+        normal: 'Flat along the TP baseline at the J-point (neither elevated > 1 mm nor depressed > 0.5 mm)',
+        meaning: 'Starts at the J-point (junction where QRS ends) and runs to the start of the T wave. All ventricular muscle cells are uniformly depolarized, so zero net voltage flows.',
+        pearl: 'ST Elevation = acute transmural injury (STEMI or Pericarditis). Horizontal/downsloping ST Depression = subendocardial ischemia or digoxin/strain.'
+      },
+      {
+        id: 't', label: 'T Wave', range: [0.36, 0.52], color: '#10b981', heartGroup: 'repol',
+        phaseTitle: 'Ventricular Repolarization (Electrical Reset)',
+        normal: 'Upright in Lead II · Asymmetric (gentle upstroke, steeper downstroke)',
+        meaning: 'Ventricles recharge their resting membrane gradient for the next heartbeat. (Atrial repolarization happens earlier, hidden inside the much larger QRS complex.)',
+        pearl: 'Tall narrow "tented" T = Hyperkalemia emergency! Deep symmetric T inversion = Myocardial ischemia. Flattened T + U wave = Hypokalemia.'
+      },
+      {
+        id: 'qt', label: 'QT Interval', range: [0.19, 0.52], color: '#0ea5e9', heartGroup: 'repol',
+        phaseTitle: 'Total Ventricular Electrical Systole (Depolarization + Repolarization)',
+        normal: 'QTc < 440 ms (men) / < 460 ms (women) · Visual rule: QT should be < half the R–R interval at normal heart rates',
+        meaning: 'Spans from the start of the QRS complex to the end of the T wave.',
+        pearl: 'Prolonged QT (from medications, hypocalcemia, hypomagnesemia, or congenital LQTS) creates vulnerable refractory periods that can trigger polymorphic VT (Torsades de Pointes).'
+      }
+    ];
+
+    function initBasicsModule() {
+      const container = document.getElementById('segmentPills');
+      container.innerHTML = SEGMENTS_INFO.map(seg => `
+        <button type="button" data-seg="${seg.id}" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium transition ${state.selectedSegment === seg.id ? 'pill-active' : ''}">
+          ${seg.label}
+        </button>
+      `).join('');
+      container.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedSegment = btn.dataset.seg;
+          const seg = SEGMENTS_INFO.find(s => s.id === state.selectedSegment);
+          if (seg && !state.beatPlaying) {
+            state.beatPhase = ((seg.range[0] + seg.range[1]) * 0.5) / 0.80;
+            document.getElementById('beatScrub').value = Math.round(state.beatPhase * 100);
+          }
+          initBasicsModule();
+          renderSingleBeatExplorer();
+        });
+      });
+      renderSegmentDetailCard();
+      renderRulerExplorer();
+    }
+
+    function renderSegmentDetailCard() {
+      const seg = SEGMENTS_INFO.find(s => s.id === state.selectedSegment) || SEGMENTS_INFO[0];
+      document.getElementById('segmentDetailCard').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="font-bold text-sm" style="color:${seg.color}">${seg.label} — ${seg.phaseTitle}</span>
+          <span class="px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] font-mono">${seg.normal}</span>
+        </div>
+        <p class="text-[var(--foreground)] leading-relaxed">${seg.meaning}</p>
+        <p class="text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">Clinical Pearl:</strong> ${seg.pearl}</p>
+      `;
+    }
+
+    function updateHeartSvgConduction(tSec) {
+      const sa = document.getElementById('cond-sa');
+      const atria = document.getElementById('cond-atria');
+      const av = document.getElementById('cond-av');
+      const his = document.getElementById('cond-his-purkinje');
+      const repol = document.getElementById('cond-repol');
+      const badge = document.getElementById('conductionPhaseBadge');
+      if (!sa) return;
+
+      sa.setAttribute('opacity', '0.3'); sa.setAttribute('r', '6');
+      atria.setAttribute('opacity', '0.22');
+      av.setAttribute('opacity', '0.25'); av.setAttribute('r', '6');
+      his.setAttribute('opacity', '0.22');
+      repol.setAttribute('opacity', '0');
+
+      if (tSec < 0.12) {
+        sa.setAttribute('opacity', '1'); sa.setAttribute('r', '9');
+        atria.setAttribute('opacity', '1');
+        badge.textContent = '1. SA Node & Atria Depolarize (P Wave)';
+      } else if (tSec < 0.19) {
+        av.setAttribute('opacity', '1'); av.setAttribute('r', '9');
+        badge.textContent = '2. AV Node Physiological Pause (PR Segment)';
+      } else if (tSec < 0.28) {
+        his.setAttribute('opacity', '1');
+        badge.textContent = '3. His–Purkinje Ventricular Surge (QRS)';
+      } else if (tSec < 0.36) {
+        his.setAttribute('opacity', '0.55');
+        badge.textContent = '4. Isoelectric Plateau (ST Segment)';
+      } else if (tSec < 0.53) {
+        repol.setAttribute('opacity', '0.95');
+        badge.textContent = '5. Ventricular Repolarization (T Wave)';
+      } else {
+        badge.textContent = '6. Diastolic Electrical Rest (TP Baseline)';
+      }
+    }
+
+    function renderSingleBeatExplorer() {
+      const canvas = document.getElementById('singleBeatCanvas');
+      if (!canvas) return;
+      const { ctx, w, h } = setupHiDPICanvas(canvas, 215);
+      const totalSec = 0.80; // 20mm at 25mm/s magnified so every small box is huge & clear
+      const pxPerMm = w / (totalSec * 25);
+      const baselineY = h * 0.68;
+      drawEcgGrid(ctx, w, h, pxPerMm, state.monitorMode, 0, baselineY);
+
+      const seg = SEGMENTS_INFO.find(s => s.id === state.selectedSegment) || SEGMENTS_INFO[0];
+      const xStart = (seg.range[0] / totalSec) * w;
+      const xEnd = (seg.range[1] / totalSec) * w;
+
+      // Highlight active segment band
+      ctx.save();
+      ctx.fillStyle = seg.color + '26';
+      ctx.fillRect(xStart, 0, xEnd - xStart, h);
+      ctx.strokeStyle = seg.color;
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([4, 3]);
+      ctx.beginPath();
+      ctx.moveTo(xStart, 0); ctx.lineTo(xStart, h);
+      ctx.moveTo(xEnd, 0); ctx.lineTo(xEnd, h);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = seg.color;
+      ctx.font = '700 12px ui-sans-serif, system-ui, sans-serif';
+      ctx.fillText(seg.label, Math.min(w - 75, xStart + 5), 16);
+      ctx.restore();
+
+      // Draw full single beat waveform
+      const pxPerMv = 10 * pxPerMm;
+      ctx.save();
+      ctx.strokeStyle = state.monitorMode ? '#4ade80' : '#111827';
+      ctx.lineWidth = 2.6;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      for (let px = 0; px <= w; px += 1.5) {
+        const t = (px / w) * totalSec;
+        const mv = sampleNormalBeat(t);
+        const y = baselineY - mv * pxPerMv;
+        if (px === 0) ctx.moveTo(px, y); else ctx.lineTo(px, y);
+      }
+      ctx.stroke();
+
+      // Wave letter annotations (min 12px)
+      ctx.font = '700 12px ui-monospace, monospace';
+      ctx.fillStyle = state.monitorMode ? '#bbf7d0' : '#1f2937';
+      const labels = [
+        { txt: 'P', t: 0.075, dy: -12 },
+        { txt: 'Q', t: 0.20, dy: 18 },
+        { txt: 'R', t: 0.224, dy: -10 },
+        { txt: 'S', t: 0.250, dy: 18 },
+        { txt: 'J', t: 0.278, dy: -10 },
+        { txt: 'T', t: 0.425, dy: -12 }
+      ];
+      labels.forEach(lb => {
+        const lx = (lb.t / totalSec) * w;
+        const ly = baselineY - sampleNormalBeat(lb.t) * pxPerMv + lb.dy;
+        ctx.fillText(lb.txt, lx - 4, Math.max(15, Math.min(h - 8, ly)));
+      });
+
+      // Live conduction dot cursor
+      const curSec = state.beatPhase * totalSec;
+      const cx = state.beatPhase * w;
+      const cy = baselineY - sampleNormalBeat(curSec) * pxPerMv;
+      ctx.fillStyle = '#ef4444';
+      ctx.beginPath();
+      ctx.arc(cx, cy, 5.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+
+      document.getElementById('beatTimeLabel').textContent = curSec.toFixed(2) + ' s';
+      updateHeartSvgConduction(curSec);
+    }
+
+    function renderRulerExplorer() {
+      const canvas = document.getElementById('rulerCanvas');
+      if (!canvas) return;
+      const { ctx, w, h } = setupHiDPICanvas(canvas, 120);
+      const totalSmallBoxes = 36;
+      const pxPerMm = w / totalSmallBoxes;
+      const baselineY = h * 0.72;
+      drawEcgGrid(ctx, w, h, pxPerMm, state.monitorMode, 0, baselineY);
+
+      const r1Box = 3; // first R peak at 3rd small box
+      const rrBoxes = state.rulerSmallBoxes;
+      const r2Box = r1Box + rrBoxes;
+      const pxPerMv = 10 * pxPerMm * 0.72;
+
+      // Draw 300-rule tick labels at 1, 2, 3, 4, 5, 6 large boxes after R1
+      const ruleMarks = [
+        { lb: 1, rate: '300' }, { lb: 2, rate: '150' }, { lb: 3, rate: '100' },
+        { lb: 4, rate: '75' }, { lb: 5, rate: '60' }, { lb: 6, rate: '50' }
+      ];
+      ctx.save();
+      ctx.font = '700 12px ui-monospace, monospace';
+      ruleMarks.forEach(m => {
+        const mx = (r1Box + m.lb * 5) * pxPerMm;
+        if (mx < w - 12) {
+          ctx.strokeStyle = state.monitorMode ? 'rgba(250,204,21,0.5)' : 'rgba(190,18,60,0.45)';
+          ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.moveTo(mx, 18); ctx.lineTo(mx, h); ctx.stroke();
+          ctx.fillStyle = state.monitorMode ? '#fde047' : '#9f1239';
+          ctx.fillText(m.rate, mx - 11, 14);
+        }
+      });
+
+      // Highlight R-R caliper span
+      const x1 = r1Box * pxPerMm;
+      const x2 = r2Box * pxPerMm;
+      ctx.fillStyle = 'rgba(59, 130, 246, 0.16)';
+      ctx.fillRect(x1, 20, x2 - x1, h - 24);
+
+      // Synthesize trace with beats spaced by rrBoxes * 0.04s
+      const rrSec = rrBoxes * 0.04;
+      const rPeakOffset = 0.224;
+      ctx.strokeStyle = state.monitorMode ? '#4ade80' : '#111827';
+      ctx.lineWidth = 2.1;
+      ctx.beginPath();
+      for (let px = 0; px <= w; px += 1.5) {
+        const tStrip = (px / pxPerMm) * 0.04;
+        // Place R peaks at r1Box*0.04 + k*rrSec
+        const tRelFirstR = tStrip - r1Box * 0.04;
+        const k = Math.round(tRelFirstR / rrSec);
+        let mv = 0;
+        for (let j = k - 1; j <= k + 1; j++) {
+          const beatStart = r1Box * 0.04 + j * rrSec - rPeakOffset;
+          const localT = tStrip - beatStart;
+          if (localT >= 0 && localT <= 0.65) {
+            mv += sampleNormalBeat(localT, { tScale: rrSec < 0.36 ? 0.65 : 1 });
+          }
+        }
+        const y = baselineY - mv * pxPerMv;
+        if (px === 0) ctx.moveTo(px, y); else ctx.lineTo(px, y);
+      }
+      ctx.stroke();
+      ctx.restore();
+
+      const bpm = Math.round(1500 / rrBoxes);
+      const largeBoxes = (rrBoxes / 5).toFixed(1);
+      document.getElementById('rulerRateReadout').textContent = `${bpm} BPM (${bpm < 60 ? 'Brady' : bpm > 100 ? 'Tachy' : 'Normal'})`;
+      document.getElementById('rulerBoxesText').textContent = `${rrBoxes} small (${largeBoxes} large)`;
+      document.getElementById('rulerFormulaBox').textContent =
+        `1500 ÷ ${rrBoxes} small boxes = ${bpm} BPM  |  300 ÷ ${largeBoxes} large boxes = ${bpm} BPM  (R–R = ${(rrBoxes * 0.04).toFixed(2)} s)`;
+    }
+
+    // =========================================================================
+    // 4. MODULE 2 DATA & RENDERING (GUIDED 5-STEP METHOD)
+    // =========================================================================
+    const FIVE_STEPS_DATA = [
+      {
+        num: 1,
+        short: '1. Heart Rate',
+        title: 'Step 1: Determine the Heart Rate (Fast, Slow, or Normal?)',
+        summary: 'Normal adult resting heart rate is 60–100 BPM. Below 60 = Bradycardia; above 100 = Tachycardia.',
+        bullets: [
+          '<strong>300 Rule (Regular rhythms):</strong> Find an R wave on a thick line and count thick lines to the next R: <code>300 → 150 → 100 → 75 → 60 → 50</code>.',
+          '<strong>1500 Rule (Exact regular rate):</strong> Count small 1 mm boxes between two R waves: <code>1500 ÷ small boxes = BPM</code>.',
+          '<strong>6-Second Strip × 10 Rule (Best for Irregular rhythms like AFib!):</strong> Count all QRS complexes inside a 6-second strip (30 large boxes) and multiply by <code>10</code>.'
+        ],
+        demoRhythm: 'afib',
+        demoBpm: 90,
+        question: 'Look at this irregular 6.0-second strip (30 large boxes). Count the R-waves and multiply by 10—what is the approximate ventricular rate?',
+        choices: ['~50 BPM (Bradycardia)', '__COUNT_CORRECT__', '~160 BPM (Rapid Tachycardia)'],
+        explain: 'On an irregular strip (like Atrial Fibrillation), R–R intervals change every beat—so the 300 rule on a single beat misleads you. Counting QRS complexes across 6 seconds × 10 gives a reliable average rate!'
+      },
+      {
+        num: 2,
+        short: '2. Rhythm',
+        title: 'Step 2: Assess Ventricular Rhythm Regularity ("March It Out")',
+        summary: 'Measure R-to-R spacing across the entire strip using calipers or two marks on a piece of paper.',
+        bullets: [
+          '<strong>Regular:</strong> Every R–R interval is identical (within 1 small box). Seen in Normal Sinus, Sinus Tachy, SVT, AFlutter (fixed block), Monomorphic VTach.',
+          '<strong>Regularly Irregular:</strong> Irregular, yet follows a repeating mathematical pattern (grouped beating)—classic for <strong>2nd-Degree AV Block (Wenckebach / Mobitz II)</strong> or <strong>Ventricular Bigeminy</strong>.',
+          '<strong>Irregularly Irregular:</strong> Totally unpredictable R–R spacing with zero repeating pattern—think <strong>Atrial Fibrillation</strong> until proven otherwise!'
+        ],
+        demoRhythm: 'avb_2_1',
+        demoBpm: 76,
+        question: 'Inspect the R–R spacing on this strip. Notice beats cluster in repeating groups of 3 separated by a pause. How do you classify this rhythm?',
+        choices: ['Strictly Regular', 'Regularly Irregular (Grouped Beating)', 'Total Flatline (Asystole)'],
+        correctIdx: 1,
+        explain: 'Grouped beating (repeating clusters of QRS complexes separated by pauses) is "Regularly Irregular"—a signature clue pointing straight to 2nd-degree AV block (here, Wenckebach)!'
+      },
+      {
+        num: 3,
+        short: '3. P-Waves',
+        title: 'Step 3: Inspect the P-Waves & P:QRS Relationship',
+        summary: 'Ask three questions: (1) Are P-waves present? (2) Are they upright & identical in Lead II? (3) Is there one P-wave married to every QRS?',
+        bullets: [
+          '<strong>Normal Sinus P-waves:</strong> Smooth, upright in Lead II, identical morphology, 1 P before every QRS.',
+          '<strong>Sawtooth "F" Waves (300/min):</strong> Atrial Flutter (often 2:1 or 4:1 conduction).',
+          '<strong>Chaotic wavy baseline with NO P-waves:</strong> Atrial Fibrillation.',
+          '<strong>Inverted P-wave (or buried inside QRS):</strong> Impulse started near the AV junction and travelled backward (retrograde) up the atria.'
+        ],
+        demoRhythm: 'aflutter',
+        demoBpm: 75,
+        question: 'Look at the baseline between QRS complexes on this regular 75 BPM strip. What atrial activity replaces normal P-waves?',
+        choices: ['Normal 1:1 Sinus P-waves', 'Sawtooth Atrial Flutter (F) waves (~300/min, 4:1 block)', 'Ventricular Pacemaker Spikes'],
+        correctIdx: 1,
+        explain: 'Continuous sawtooth flutter waves at 300/min (one tooth every large box!) with a QRS every 4th flutter wave = Atrial Flutter with 4:1 AV conduction.'
+      },
+      {
+        num: 4,
+        short: '4. PR Interval',
+        title: 'Step 4: Measure the PR Interval (3 to 5 Small Boxes)',
+        summary: 'Measure from the BEGINNING of the P-wave to the BEGINNING of the QRS complex. Normal = 0.12 to 0.20 seconds.',
+        bullets: [
+          '<strong>Short PR (< 0.12 s / < 3 small boxes):</strong> Pre-excitation bypass pathway (WPW with Delta wave) or junctional pacemaker.',
+          '<strong>Constant Prolonged PR (> 0.20 s / > 1 large box):</strong> 1st-Degree AV Block (every P still conducts).',
+          '<strong>Progressive PR lengthening until a dropped QRS:</strong> 2nd-Degree Type I (Wenckebach) — <em>"Longer, longer, longer, drop!"</em>',
+          '<strong>Constant PR with sudden dropped QRS:</strong> 2nd-Degree Type II (Mobitz II). <strong>Total P–QRS independence:</strong> 3rd-Degree Complete Block.'
+        ],
+        demoRhythm: 'avb_1',
+        demoBpm: 68,
+        question: 'Count the small boxes from the start of each P-wave to the start of the QRS complex on this strip (~7 small boxes = 0.28 s), with 1:1 conduction. What does this indicate?',
+        choices: ['Normal PR Interval (0.12–0.20 s)', '1st-Degree AV Block (Constant PR > 0.20 s)', '3rd-Degree Complete Heart Block'],
+        correctIdx: 1,
+        explain: 'Every P-wave conducts to a QRS, and the PR interval is fixed at 0.28 s (> 5 small boxes / > 0.20 s)—textbook 1st-Degree AV Block.'
+      },
+      {
+        num: 5,
+        short: '5. QRS & ST–T',
+        title: 'Step 5: Measure QRS Width (< 3 Small Boxes) & Scan ST–T',
+        summary: 'Normal QRS duration is < 0.12 s (< 3 small boxes). Always finish by checking the ST segment and T wave for ischemia or electrolyte red flags!',
+        bullets: [
+          '<strong>Narrow QRS (< 0.12 s):</strong> Supraventricular origin—impulse entered ventricles down the fast His–Purkinje network.',
+          '<strong>Wide QRS (≥ 0.12 s / ≥ 3 small boxes):</strong> Ventricular origin (PVC, VTach, Idioventricular, Ventricular Paced) OR Supraventricular with Bundle Branch Block / WPW.',
+          '<strong>Quick ST–T Safety Scan:</strong> Check J-point for ST elevation/depression, pathologic Q-waves, peaked/inverted T-waves, or QT prolongation.'
+        ],
+        demoRhythm: 'vtach',
+        demoBpm: 168,
+        question: 'This patient has a heart rate of 168 BPM with regular complexes measuring ~4 small boxes wide (0.16 s). How do you classify this rhythm?',
+        choices: ['Narrow-Complex SVT', 'Wide-Complex Monomorphic Ventricular Tachycardia', 'Normal Sinus Rhythm'],
+        correctIdx: 1,
+        explain: 'Rapid, regular complexes ≥ 0.12 s (≥ 3 small boxes) wide without sinus P-waves represent Wide-Complex Tachycardia—treat as Ventricular Tachycardia until proven otherwise!'
+      }
+    ];
+
+    function renderStepsModule() {
+      const bar = document.getElementById('stepSelectorBar');
+      const doneCount = Object.keys(state.completedSteps).filter(k => state.completedSteps[k]).length;
+      document.getElementById('stepsProgressLabel').textContent = `${doneCount} / 5`;
+
+      bar.innerHTML = FIVE_STEPS_DATA.map((st, idx) => {
+        const isActive = idx === state.activeStepIdx;
+        const isDone = !!state.completedSteps[st.num];
+        return `
+          <button type="button" data-stepidx="${idx}" class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-left transition ${isActive ? 'pill-active' : ''}">
+            <div class="flex items-center justify-between gap-1 text-xs font-bold">
+              <span>${st.short}</span>
+              <span>${isDone ? '✓' : ''}</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      bar.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeStepIdx = Number(btn.dataset.stepidx);
+          renderStepsModule();
+        });
+      });
+
+      const cur = FIVE_STEPS_DATA[state.activeStepIdx];
+      document.getElementById('stepLessonContent').innerHTML = `
+        <h3 class="text-base font-bold">${cur.title}</h3>
+        <p class="text-[var(--muted-foreground)] leading-relaxed">${cur.summary}</p>
+        <ul class="space-y-2 list-disc pl-4 leading-relaxed">
+          ${cur.bullets.map(b => `<li>${b}</li>`).join('')}
+        </ul>
+      `;
+
+      // Render demo 6-second strip & count complexes inside [0, 6.0s]
+      const sched = buildRhythmSchedule(cur.demoRhythm, cur.demoBpm);
+      const qrsInSix = sched.beats.filter(b => b.t >= 0.15 && b.t <= 5.85 && !b.droppedQrs && b.kind !== 'p_only').length;
+      renderStaticSixSecStrip('stepDemoCanvas', sched, 150, false);
+
+      const choices = cur.choices.map(c => c === '__COUNT_CORRECT__' ? `~${qrsInSix * 10} BPM (${qrsInSix} QRS × 10)` : c);
+      const correctIdx = cur.correctIdx !== undefined ? cur.correctIdx : 1;
+
+      const qBox = document.getElementById('stepMiniQuizBox');
+      qBox.innerHTML = `
+        <p class="font-semibold text-[var(--foreground)]">${cur.question}</p>
+        <div class="grid grid-cols-1 gap-1.5">
+          ${choices.map((ch, i) => `
+            <button type="button" data-ans="${i}" class="step-ans-btn px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left font-medium hover:opacity-90 transition">
+              ${String.fromCharCode(65 + i)}. ${ch}
+            </button>
+          `).join('')}
+        </div>
+        <div id="stepAnsFeedback" class="hidden p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--card)] leading-relaxed"></div>
+      `;
+
+      qBox.querySelectorAll('.step-ans-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const picked = Number(btn.dataset.ans);
+          const fb = document.getElementById('stepAnsFeedback');
+          fb.classList.remove('hidden');
+          if (picked === correctIdx) {
+            state.completedSteps[cur.num] = true;
+            persistProgress();
+            fb.innerHTML = `<strong style="color:var(--success)">Correct!</strong> ${cur.explain}`;
+            renderStepsModule();
+            document.getElementById('stepAnsFeedback').classList.remove('hidden');
+            document.getElementById('stepAnsFeedback').innerHTML = `<strong style="color:var(--success)">Correct! ✓ Step ${cur.num} mastered.</strong> ${cur.explain}`;
+          } else {
+            fb.innerHTML = `<strong style="color:var(--error)">Try again:</strong> Re-check the 6-second strip above using Step ${cur.num}'s rule.`;
+          }
+        });
+      });
+    }
+
+    // =========================================================================
+    // 5. MODULE 3: 21 PATHOLOGIC ANOMALIES VS. NORMAL COUNTERPARTS
+    // =========================================================================
+    const PATH_CATEGORIES = [
+      { id: 'all', label: 'All Anomalies (21)' },
+      { id: 'p_wave', label: 'P-Wave (4)' },
+      { id: 'pr_seg', label: 'PR & Pre-Excitation (3)' },
+      { id: 'qrs_comp', label: 'QRS Complex (5)' },
+      { id: 'st_ischemia', label: 'ST & Ischemia (4)' },
+      { id: 't_qt_elec', label: 'T / QT / Electrolytes (5)' }
+    ];
+
+    const PATHOLOGY_CATALOG = [
+      // --- P-WAVE ANOMALIES ---
+      {
+        id: 'p_pulmonale', cat: 'p_wave', catLabel: 'P-Wave Anomaly', urgency: 'Moderate',
+        name: 'Right Atrial Enlargement (P Pulmonale)',
+        normalMetric: 'Normal P: < 2.5 mm tall, < 0.12 s',
+        abnMetric: 'Tall Peaked P: 3.6 mm (> 2.5 mm)',
+        focusZone: [0.02, 0.13], calloutLabel: 'Tall Peaked P (>2.5 mm)',
+        whatChanged: 'P-wave shoots sharply upward > 2.5 small boxes (0.25 mV) in inferior leads (II, III, aVF) without widening > 0.12 s.',
+        criteria: 'P amplitude ≥ 2.5 mm in Lead II/III/aVF; normal P duration (< 0.12 s).',
+        causes: 'Severe COPD / Cor Pulmonale, Pulmonary Hypertension, Pulmonic or Tricuspid Stenosis, Congenital heart disease.',
+        dontConfuse: 'Unlike Left Atrial Enlargement (P mitrale), P pulmonale grows TALL rather than WIDE because right atrial depolarization finishes before left atrial depolarization ends.'
+      },
+      {
+        id: 'p_mitrale', cat: 'p_wave', catLabel: 'P-Wave Anomaly', urgency: 'Moderate',
+        name: 'Left Atrial Enlargement (P Mitrale)',
+        normalMetric: 'Normal P: Single smooth peak < 0.12 s',
+        abnMetric: 'Wide Bifid "M" P: 0.14 s (> 0.12 s)',
+        focusZone: [0.015, 0.165], calloutLabel: 'Wide Notched "M" P-Wave',
+        whatChanged: 'Delayed left atrial activation stretches the P-wave past 3 small boxes (> 0.12 s) and splits it into a double-humped "M" notch.',
+        criteria: 'P duration ≥ 0.12 s in Lead II with ≥ 0.04 s (1 small box) between the two peaks (plus deep negative terminal P in V1).',
+        causes: 'Mitral Stenosis / Regurgitation, Chronic Systemic Hypertension, Aortic Valve Disease, Hypertrophic Cardiomyopathy.',
+        dontConfuse: 'Memory hook: P Mitrale looks like the letter "M" (Mitral valve / Left Atrium); P Pulmonale looks like a tall tent pole (Pulmonary / Right Atrium).'
+      },
+      {
+        id: 'p_inverted', cat: 'p_wave', catLabel: 'P-Wave Anomaly', urgency: 'Monitor',
+        name: 'Inverted (Retrograde) P-Wave',
+        normalMetric: 'Normal P: Upright (+0.16 mV) in Lead II',
+        abnMetric: 'Negative P (-0.17 mV) + Short PR',
+        focusZone: [0.05, 0.18], calloutLabel: 'Inverted Retrograde P',
+        whatChanged: 'Instead of an upright sinus P-wave, the P-wave deflects downward below the baseline in Lead II with a short PR (or appears right after QRS).',
+        criteria: 'Negative P-wave axis in Lead II; narrow QRS unless aberrant conduction is present.',
+        causes: 'Junctional pacemaker focus, Low ectopic atrial rhythm, AV nodal re-entry (AVNRT), or Lead reversal (RA/LL swap).',
+        dontConfuse: 'If Lead I AND Lead II both have inverted P-waves and negative QRS in Lead I, check for Right-Arm / Left-Arm limb lead misplacement first!'
+      },
+      {
+        id: 'p_absent_fib', cat: 'p_wave', catLabel: 'P-Wave Anomaly', urgency: 'High-Yield',
+        name: 'Absent P-Wave with Fibrillatory Baseline (f-waves)',
+        normalMetric: 'Normal P: Distinct coordinated wave',
+        abnMetric: 'No P-Wave · Chaotic f-waves',
+        focusZone: [0.01, 0.19], calloutLabel: 'Chaotic Fibrillatory Baseline',
+        whatChanged: 'The discrete upright P-wave completely disappears, replaced by fine chaotic baseline undulations (350–600/min) from uncoordinated atrial quivering.',
+        criteria: 'Absence of consistent P-waves across the strip + irregularly irregular R–R intervals.',
+        causes: 'Atrial Fibrillation (hypertension, heart failure, valvular disease, thyrotoxicosis, post-op, alcohol "holiday heart", PE).',
+        dontConfuse: 'Do not mistake motion artifact or Parkinsonian tremor for AFib—artifact usually preserves regular R–R intervals and visible sinus P-waves in at least one lead.'
+      },
+
+      // --- PR & PRE-EXCITATION ANOMALIES ---
+      {
+        id: 'wpw_delta', cat: 'pr_seg', catLabel: 'PR / Pre-Excitation', urgency: 'High Alert',
+        name: 'WPW Syndrome — Short PR + Slurred Delta Wave',
+        normalMetric: 'Normal PR: 0.16 s · Sharp QRS takeoff',
+        abnMetric: 'PR 0.09 s (<0.12 s) + Slurred Delta Upstroke',
+        focusZone: [0.03, 0.23], calloutLabel: 'Short PR + Delta Wave',
+        whatChanged: 'An accessory pathway (Bundle of Kent) bypasses the AV node pause, starting ventricular depolarization early as a slurred ramp ("Delta wave") into the R-wave.',
+        criteria: 'Triad: (1) Short PR < 0.12 s, (2) Slurred initial QRS upstroke (Delta wave), (3) Modestly widened QRS ≥ 0.11 s + secondary ST-T changes.',
+        causes: 'Congenital accessory AV myocardial pathway (Wolff–Parkinson–White pattern/syndrome).',
+        dontConfuse: 'CRITICAL SAFETY PEARL: If a WPW patient develops Atrial Fibrillation (irregular wide-complexachy), NEVER give AV-nodal blockers (adenosine, diltiazem, beta-blockers, digoxin)—blocking the AV node forces impulses down the accessory tract into lethal VFib!'
+      },
+      {
+        id: 'pr_prolonged', cat: 'pr_seg', catLabel: 'PR Interval Anomaly', urgency: 'Monitor',
+        name: 'Prolonged PR Interval (1st-Degree AV Block)',
+        normalMetric: 'Normal PR: 0.12–0.20 s (3–5 small boxes)',
+        abnMetric: 'Prolonged PR: 0.30 s (7.5 small boxes)',
+        focusZone: [0.03, 0.33], calloutLabel: 'PR = 0.30 s (> 1 Large Box)',
+        whatChanged: 'The flat PR segment stretches well past 1 large box (> 0.20 s) due to slowed conduction through the AV node, while still conducting 1:1 to a normal QRS.',
+        criteria: 'PR interval consistently > 0.20 s (> 200 ms) with every P-wave followed by a QRS.',
+        causes: 'High vagal tone (athletes), AV-nodal medications (beta-blockers, verapamil/diltiazem, digoxin), inferior MI, myocarditis, Lyme carditis.',
+        dontConfuse: 'Always verify that PR stays CONSTANT across the entire strip—if PR creeps longer beat-by-beat until a QRS drops, it is 2nd-Degree Type I (Wenckebach)!'
+      },
+      {
+        id: 'pr_depression', cat: 'pr_seg', catLabel: 'PR Segment Anomaly', urgency: 'High-Yield',
+        name: 'PR-Segment Depression (Atrial Injury Sign)',
+        normalMetric: 'Normal PR Segment: Isoelectric with TP line',
+        abnMetric: 'PR Depressed -1.3 mm below TP baseline',
+        focusZone: [0.09, 0.21], calloutLabel: 'PR Segment Dips Below TP Line',
+        whatChanged: 'Compare the PR segment to the flat TP baseline after the T-wave: the PR segment sags noticeably downward below the baseline.',
+        criteria: 'PR-segment depression ≥ 0.5–0.8 mm relative to the TP baseline (usually accompanied by PR elevation in aVR and concave ST elevation).',
+        causes: 'Acute Pericarditis (classic early sign!) or Atrial Infarction.',
+        dontConfuse: 'Always use the TP segment (end of T to next P) as your true zero baseline! A depressed PR segment can create the optical illusion of ST elevation if you mistakenly use PR as zero.'
+      },
+
+      // --- QRS COMPLEX ANOMALIES ---
+      {
+        id: 'pathologic_q', cat: 'qrs_comp', catLabel: 'QRS Anomaly', urgency: 'High-Yield',
+        name: 'Pathologic Q-Wave (Prior Transmural Myocardial Infarction)',
+        normalMetric: 'Physiologic septal q: < 0.04 s, tiny (<1 mm)',
+        abnMetric: 'Deep Wide Q: 0.05 s wide, > 35% of R height',
+        focusZone: [0.17, 0.24], calloutLabel: 'Deep Wide Pathologic Q',
+        whatChanged: 'Instead of a tiny pencil-thin septal q-wave, the first QRS deflection plunges deep and wide (> 1 small box wide and > 25% of R-wave amplitude).',
+        criteria: 'Q-wave duration ≥ 0.04 s (≥ 1 mm wide) AND depth > 25% of ensuing R-wave (or > 2 mm deep) in two contiguous leads.',
+        causes: 'Completed/prior transmural myocardial infarction (electrically dead scar tissue acts as a window viewing opposite-wall forces away from the lead).',
+        dontConfuse: 'An isolated narrow Q in Lead III or aVR can be normal; true pathologic Q-waves are WIDE (≥ 1 small box) and appear in anatomical lead groups (e.g., II, III, aVF for inferior scar).'
+      },
+      {
+        id: 'rbbb_rsr', cat: 'qrs_comp', catLabel: 'QRS Conduction', urgency: 'Moderate',
+        name: 'Right Bundle Branch Block (RBBB — "Rabbit Ears" rsR\')',
+        normalMetric: 'Normal QRS: Narrow 0.08 s (< 3 small boxes)',
+        abnMetric: 'Wide QRS 0.14 s · M-shaped rsR\' + T inversion',
+        focusZone: [0.18, 0.35], calloutLabel: 'Wide rsR\' ("M" / Rabbit Ears)',
+        whatChanged: 'Left ventricle depolarizes on time (initial rS), then right ventricle depolarizes late cell-by-cell, producing a tall secondary R\' ("rabbit ear") widening QRS ≥ 0.12 s.',
+        criteria: 'QRS ≥ 0.12 s (≥ 3 small boxes), rsR\' ("M" pattern in V1/anterior view; wide slurred S in I/V6), plus appropriate discordant T inversion.',
+        causes: 'Degenerative conduction disease, Pulmonary Embolism / acute RV strain, ischemia, congenital ASD, or benign incidental finding.',
+        dontConfuse: 'Mnemonic "MaRRoW": In V1, an M-shaped QRS (rsR\') with wide W-shaped S in V6 = RBBB!'
+      },
+      {
+        id: 'lbbb_broad', cat: 'qrs_comp', catLabel: 'QRS Conduction', urgency: 'High Alert',
+        name: 'Left Bundle Branch Block (LBBB — Broad Notched R)',
+        normalMetric: 'Normal QRS: Narrow 0.08 s with small septal q',
+        abnMetric: 'Wide QRS 0.15 s · Absent q · Broad Notched R',
+        focusZone: [0.18, 0.36], calloutLabel: 'Wide Notched Monophasic R',
+        whatChanged: 'Normal left-to-right septal depolarization is lost (no septal q-wave!), and the massive left ventricle depolarizes slowly from right-to-left as a wide notched R plateau.',
+        criteria: 'QRS ≥ 0.12 s, absent Q-waves in lateral leads, broad notched/slurred R-wave + discordant ST depression / T-wave inversion.',
+        causes: 'Structural heart disease: Cardiomyopathy, Aortic Stenosis, Chronic Hypertension, Acute Anterior/LAD MI, Lenègre/Lev disease.',
+        dontConfuse: 'Unlike RBBB (which can occur in healthy hearts), LBBB almost always reflects underlying left-sided heart disease—and makes standard STEMI interpretation tricky (use Sgarbossa criteria)!'
+      },
+      {
+        id: 'lvh_strain', cat: 'qrs_comp', catLabel: 'QRS Voltage', urgency: 'Moderate',
+        name: 'Left Ventricular Hypertrophy (LVH) with Repolarization Strain',
+        normalMetric: 'Normal R Height: ~11.5 mm · Upright T',
+        abnMetric: 'Towering R (20 mm) + Asymmetric Strain ST–T',
+        focusZone: [0.18, 0.48], calloutLabel: 'High-Voltage R + Strain T-Inv',
+        whatChanged: 'Thickened LV muscle generates exaggerated R-wave voltage paired with downsloping ST depression and asymmetric T-wave inversion ("LV strain").',
+        criteria: 'High QRS voltage (e.g., Sokolow–Lyon S_V1 + R_V5/6 > 35 mm, or R_aVL > 11 mm) + secondary discordant asymmetric ST-T depression.',
+        causes: 'Long-standing Systemic Hypertension, Aortic Stenosis, Hypertrophic Cardiomyopathy (HCM), Coarctation of the aorta.',
+        dontConfuse: 'Notice the T-wave inversion in LVH strain is ASYMMETRIC (gradual downslope, steep return), whereas acute ischemic T-wave inversion is typically SYMMETRIC.'
+      },
+      {
+        id: 'low_voltage', cat: 'qrs_comp', catLabel: 'QRS Voltage', urgency: 'High-Yield',
+        name: 'Low-Voltage QRS Complex (Damped Signal)',
+        normalMetric: 'Normal Limb QRS: > 5 mm (0.5 mV)',
+        abnMetric: 'Damped QRS: 3.2 mm (< 5 mm in limb leads)',
+        focusZone: [0.18, 0.28], calloutLabel: 'Low QRS (< 5 mm Limb)',
+        whatChanged: 'All P-QRS-T waves shrink dramatically because fluid, air, fat, or infiltrative tissue insulates the heart from surface electrodes.',
+        criteria: 'Total QRS peak-to-trough amplitude < 5 mm (0.5 mV) in ALL limb leads (or < 10 mm in all precordial leads).',
+        causes: 'Pericardial Effusion / Cardiac Tamponade (look for electrical alternans!), Severe COPD/Emphysema, Cardiac Amyloidosis, Myxedema, Obesity.',
+        dontConfuse: 'Low-voltage QRS + Sinus Tachycardia + alternating QRS heights (electrical alternans) = Cardiac Tamponade emergency until proven otherwise!'
+      },
+
+      // --- ST-SEGMENT & ISCHEMIA / INJURY ANOMALIES ---
+      {
+        id: 'stemi_tombstone', cat: 'st_ischemia', catLabel: 'ST Elevation Emergency', urgency: 'EMERGENCY',
+        name: 'Acute STEMI (Convex / "Tombstone" ST Elevation)',
+        normalMetric: 'Normal J-point & ST: Flat on TP baseline (0 mm)',
+        abnMetric: 'Convex ST Elevation +3.8 mm merging with T',
+        focusZone: [0.25, 0.48], calloutLabel: 'Convex "Tombstone" STE',
+        whatChanged: 'The J-point and entire ST segment vault upward (+3.8 mm) in a dome/convex ("frowning") arc that fuses directly into a tall T-wave.',
+        criteria: 'New ST elevation at the J-point ≥ 1 mm in 2 contiguous anatomical leads (≥ 1.5–2.5 mm in V2–V3) often with reciprocal ST depression in opposite leads.',
+        causes: 'Acute complete thrombotic coronary artery occlusion (transmural myocardial injury) — Time is muscle!',
+        dontConfuse: 'Distinguish from Pericarditis: STEMI follows a specific coronary artery territory, frequently has convex ("frowning") STE, and produces RECIPROCAL ST depression.'
+      },
+      {
+        id: 'pericarditis_st', cat: 'st_ischemia', catLabel: 'ST & PR Pattern', urgency: 'High-Yield',
+        name: 'Acute Pericarditis (Concave "Smiley" STE + PR Depression)',
+        normalMetric: 'Normal PR & ST: Both flat on TP baseline',
+        abnMetric: 'PR Depression (-1 mm) + Concave STE (+2.0 mm)',
+        focusZone: [0.11, 0.44], calloutLabel: 'PR Dip + Concave "Smiley" STE',
+        whatChanged: 'Two clues appear together: the PR segment dips below baseline while the ST segment curves gently upward in a concave ("saddleback / smiley") contour.',
+        criteria: 'Diffuse upward-concave ST elevation across multiple non-anatomic territories + PR depression (and reciprocal STE absent except in aVR/V1).',
+        causes: 'Viral/idiopathic acute pericarditis, post-MI Dressler syndrome, autoimmune disease (SLE), uremia.',
+        dontConfuse: 'Exam classic: Pericarditis = Diffuse CONCAVE ("smiley") STE + PR depression + pleuritic chest pain relieved by leaning forward. STEMI = Localized CONVEX STE + reciprocal depression!'
+      },
+      {
+        id: 'st_depression_ischemia', cat: 'st_ischemia', catLabel: 'ST Depression', urgency: 'Urgent',
+        name: 'Subendocardial Ischemia / NSTEMI (Horizontal ST Depression)',
+        normalMetric: 'Normal ST: Isoelectric at J-point (0 mm)',
+        abnMetric: 'Flat Horizontal ST Depression -2.3 mm',
+        focusZone: [0.25, 0.42], calloutLabel: 'Horizontal ST Depression',
+        whatChanged: 'After the S-wave, the J-point fails to return to baseline, forming a sharp flat horizontal shelf -2.3 mm below the TP baseline before the T-wave.',
+        criteria: 'Horizontal or downsloping ST depression ≥ 0.5–1.0 mm measured 0.08 s (2 small boxes) past the J-point in 2 contiguous leads.',
+        causes: 'Subendocardial myocardial ischemia (unstable angina / NSTEMI), demand ischemia, or reciprocal change opposite a posterior/inferior STEMI!',
+        dontConfuse: 'Rapid UPSLOPING ST depression during exercise often recovers benignly, whereas HORIZONTAL or DOWNSLOPING ST depression is high-specificity for true myocardial ischemia.'
+      },
+      {
+        id: 'digoxin_scoop', cat: 'st_ischemia', catLabel: 'Drug Effect', urgency: 'Monitor',
+        name: 'Digoxin Effect ("Salvador Dalí Mustache" Scooped ST)',
+        normalMetric: 'Normal ST: Straight flat horizontal segment',
+        abnMetric: 'Smooth Rounded "Scooped" ST Sag (-1.6 mm)',
+        focusZone: [0.25, 0.45], calloutLabel: 'Scooped "Teacup" ST',
+        whatChanged: 'Instead of a sharp angular ischemic shelf, the ST segment sags in a smooth, rounded soup-spoon / teacup curve with a shortened QT interval.',
+        criteria: 'Coved/scooped sagging ST depression in leads with tall R-waves + shortened QT + low/biphasic T-wave.',
+        causes: 'Therapeutic presence of Digoxin ("Digoxin effect" from Na+/K+-ATPase inhibition accelerating Phase 2/3 repolarization).',
+        dontConfuse: 'High-yield board distinction: Scooped ST = Digoxin EFFECT (merely confirms patient takes digoxin). Digoxin TOXICITY causes arrhythmias (PVCs, atrial tachy with AV block, bidirectional VT)!'
+      },
+
+      // --- T-WAVE, QT, U-WAVE & ELECTROLYTE / METABOLIC ANOMALIES ---
+      {
+        id: 'hyperkalemia_peaked_t', cat: 't_qt_elec', catLabel: 'Electrolyte Emergency', urgency: 'EMERGENCY',
+        name: 'Hyperkalemia (Tall, Narrow, Symmetric "Tented" T-Waves)',
+        normalMetric: 'Normal T: Rounded, asymmetric (~3 mm)',
+        abnMetric: 'Razor-Sharp Peaked T (9.5 mm) → Wide QRS / Sine',
+        focusZone: [0.33, 0.50], calloutLabel: 'Tall Narrow "Tented" T-Wave',
+        whatChanged: 'T-waves become towering, narrow-based, and symmetric—like a sharp tent pinnacle that "would hurt to sit on." Use the stage buttons above to watch progression to wide QRS and lethal Sine Wave!',
+        criteria: 'Early (K+ > 5.5–6.5): Tall narrow symmetric T. Moderate (K+ > 7.0): Long PR, flattened/lost P, widening QRS. Severe (K+ > 8.5): Sine wave → VFib/Asystole.',
+        causes: 'Renal failure / missed dialysis, ACEi/ARB/spironolactone, rhabdomyolysis, acidosis, tumor lysis, massive hemolysis.',
+        dontConfuse: 'Hyperacute MI T-waves are tall and BROAD-BASED, whereas Hyperkalemic T-waves are tall, NARROW-BASED, and razor-pointed. First action in ECG-positive hyperkalemia: IV Calcium Gluconate to stabilize cardiac membranes!'
+      },
+      {
+        id: 'hypokalemia_u_wave', cat: 't_qt_elec', catLabel: 'Electrolyte Anomaly', urgency: 'Urgent',
+        name: 'Hypokalemia (Flattened T-Wave + Prominent U-Wave)',
+        normalMetric: 'Normal T: +3 mm · No prominent U-wave',
+        abnMetric: 'Flat T (+0.7 mm) + Prominent U-Wave (+2.1 mm)',
+        focusZone: [0.32, 0.68], calloutLabel: 'Flat T + Prominent U-Wave',
+        whatChanged: 'As potassium falls, the ST sags, the T-wave shrinks flat, and an extra positive hump—the U-wave—rises right after the T-wave ("push-pull" effect).',
+        criteria: 'ST depression, T-wave flattening/inversion, and prominent upright U-wave (> 1–2 mm or taller than the T-wave) creating a long QU interval.',
+        causes: 'Loop/thiazide diuretics, severe vomiting/diarrhea, nasogastric suction, insulin shifts, concurrent hypomagnesemia.',
+        dontConfuse: 'A giant U-wave fusing onto a flat T-wave often mimics severe QT prolongation ("pseudo-long QT")—always check serum K+ AND Mg2+ together!'
+      },
+      {
+        id: 'ischemic_t_inversion', cat: 't_qt_elec', catLabel: 'Ischemia Pattern', urgency: 'Urgent',
+        name: 'Deep Symmetric T-Wave Inversion (Myocardial Ischemia / Wellens)',
+        normalMetric: 'Normal T: Upright (+3.1 mm) in Lead II',
+        abnMetric: 'Deep Symmetric Inverted T (-4.4 mm)',
+        focusZone: [0.33, 0.53], calloutLabel: 'Symmetric Arrowhead T-Inversion',
+        whatChanged: 'With a normal narrow QRS, the T-wave flips deeply negative in a crisp, mirror-symmetric V-shape ("arrowhead" T inversion).',
+        criteria: 'Symmetric T-wave inversion ≥ 2–3 mm with preserved R-wave progression and narrow QRS.',
+        causes: 'Myocardial ischemia / evolving NSTEMI, critical proximal LAD stenosis (Wellens syndrome in V2–V3!), CNS hemorrhage ("cerebral T-waves"), PE, myocarditis.',
+        dontConfuse: 'Wellens warning: Deep symmetric T inversions in V2–V3 in a patient whose chest pain just RESOLVED can mean critical proximal LAD stenosis—stress testing can trigger massive anterior MI!'
+      },
+      {
+        id: 'long_qt', cat: 't_qt_elec', catLabel: 'Repolarization Risk', urgency: 'High Alert',
+        name: 'Prolonged QT Interval (Torsades de Pointes Precursor)',
+        normalMetric: 'Normal QT: ~0.36 s (< half of R–R interval)',
+        abnMetric: 'Prolonged QT: 0.54 s (> half of R–R interval)',
+        focusZone: [0.19, 0.74], calloutLabel: 'QT Stretched to 0.54 s',
+        whatChanged: 'Delayed ventricular repolarization pushes the T-wave far to the right, stretching the QT interval well past the halfway mark between beats.',
+        criteria: 'QTc > 450 ms (men) / > 470 ms (women); QTc > 500 ms carries high imminent risk of Torsades de Pointes!',
+        causes: 'Hypocalcemia (stretches ST plateau!), Hypomagnesemia, Hypokalemia, QT-prolonging drugs (amiodarone, sotalol, macrolides, fluoroquinolones, haloperidol, ondansetron), Congenital LQTS.',
+        dontConfuse: 'Notice Hypocalcemia characteristically prolongs the flat ST segment before a normal-shaped T-wave, pushing total QT past 0.50 s.'
+      },
+      {
+        id: 'osborn_j', cat: 't_qt_elec', catLabel: 'Metabolic / Temp', urgency: 'High-Yield',
+        name: 'Osborn (J) Wave — Hypothermia',
+        normalMetric: 'Normal J-point: Crisp return to flat baseline',
+        abnMetric: 'Positive "Camel-Hump" J-Wave Notch (+3.4 mm)',
+        focusZone: [0.23, 0.33], calloutLabel: 'Osborn (J) Notch at J-Point',
+        whatChanged: 'Right at the end of the QRS complex (the J-point), an extra positive dome/hump notches upward off the downstroke of the R-wave.',
+        criteria: 'Positive deflection at the QRS–ST junction (J-point), typically accompanied by sinus bradycardia, long PR/QT, and shivering artifact.',
+        causes: 'Hypothermia (core body temperature < 32°C / 90°F; height of Osborn wave correlates with severity of hypothermia), occasionally severe hypercalcemia.',
+        dontConfuse: 'Do not confuse an Osborn J-wave with RBBB ("rabbit ears") or STEMI—check the patient\'s core temperature and look for accompanying bradycardia!'
+      }
+    ];
+
+    // Synthesize each of the 21 Pathologic Anomalies on the exact same 0..0.82s grid as sampleNormalBeat(t)
+    function samplePathologyBeat(id, t) {
+      switch (id) {
+        case 'p_pulmonale': {
+          let v = asymGauss(t, 0.075, 0.015, 0.015, 0.37); // tall peaked P > 2.5mm
+          return v + sampleNormalBeat(t, { noP: true });
+        }
+        case 'p_mitrale': {
+          // Wide bifid M-shaped P (> 0.12s) + shifted QRS by +0.03s so PR looks natural
+          let v = asymGauss(t, 0.058, 0.017, 0.016, 0.15) + asymGauss(t, 0.105, 0.016, 0.018, 0.16);
+          return v + sampleNormalBeat(t - 0.025, { noP: true });
+        }
+        case 'p_inverted': {
+          // Retrograde inverted P close to QRS (short PR = 0.10s)
+          let v = asymGauss(t, 0.125, 0.017, 0.017, -0.17);
+          return v + sampleNormalBeat(t, { noP: true });
+        }
+        case 'p_absent_fib': {
+          const fib = 0.035 * Math.sin(t * 47) + 0.025 * Math.sin(t * 79 + 1.1) + 0.02 * Math.cos(t * 113);
+          return fib + sampleNormalBeat(t, { noP: true });
+        }
+        case 'wpw_delta': {
+          // P wave at 0.03..0.11, short PR (~0.09s), slurred delta ramp into R peak at 0.224
+          let v = asymGauss(t, 0.072, 0.018, 0.018, 0.16);
+          v += asymGauss(t, 0.175, 0.036, 0.022, 0.44); // slurred Delta ramp filling PR-QRS gap
+          v += asymGauss(t, 0.224, 0.015, 0.014, 1.05);
+          v += asymGauss(t, 0.258, 0.010, 0.012, -0.14);
+          // Secondary mild discordant ST-T sag
+          v += smoothPlateau(t, 0.26, 0.39, 0.02, 0.03, -0.08);
+          v += asymGauss(t, 0.425, 0.045, 0.035, 0.14);
+          return v;
+        }
+        case 'pr_prolonged': {
+          return sampleNormalBeat(t, { pr: 0.30 });
+        }
+        case 'pr_depression': {
+          let v = sampleNormalBeat(t);
+          v += smoothPlateau(t, 0.105, 0.188, 0.012, 0.008, -0.13);
+          return v;
+        }
+        case 'pathologic_q': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          // Deep wide Q (>0.04s, -0.46 mV)
+          v += asymGauss(t, 0.200, 0.013, 0.014, -0.48);
+          v += asymGauss(t, 0.236, 0.010, 0.011, 0.92);
+          v += asymGauss(t, 0.43, 0.045, 0.035, 0.22);
+          return v;
+        }
+        case 'rbbb_rsr': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          // r-s-R' M-shaped wide complex (0.14s) + discordant inverted T
+          v += asymGauss(t, 0.205, 0.008, 0.008, 0.42);   // initial r
+          v += asymGauss(t, 0.228, 0.009, 0.010, -0.34);  // s trough
+          v += asymGauss(t, 0.272, 0.017, 0.022, 1.02);   // broad tall R'
+          v += asymGauss(t, 0.44, 0.045, 0.036, -0.26);   // discordant T inversion
+          return v;
+        }
+        case 'lbbb_broad': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          // No septal q; broad notched monophasic R (0.15s wide) + discordant ST-T inversion
+          v += asymGauss(t, 0.225, 0.018, 0.020, 0.96);
+          v += asymGauss(t, 0.275, 0.020, 0.022, 1.04);
+          v += smoothPlateau(t, 0.30, 0.42, 0.02, 0.03, -0.15);
+          v += asymGauss(t, 0.45, 0.046, 0.036, -0.32);
+          return v;
+        }
+        case 'lvh_strain': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.10);
+          v += asymGauss(t, 0.224, 0.009, 0.010, 1.92); // towering high-voltage R
+          v += asymGauss(t, 0.248, 0.008, 0.009, -0.22);
+          // Downsloping asymmetric LV strain ST-T
+          v += smoothPlateau(t, 0.265, 0.41, 0.02, 0.025, -0.14);
+          v += asymGauss(t, 0.43, 0.052, 0.024, -0.30);
+          return v;
+        }
+        case 'low_voltage': {
+          return sampleNormalBeat(t, { qrsScale: 0.26, tScale: 0.35 }) * 0.95;
+        }
+        case 'stemi_tombstone': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.12);
+          v += asymGauss(t, 0.224, 0.009, 0.011, 1.12);
+          // Convex dome ST elevation (+0.38 mV) fusing into T-wave
+          v += smoothPlateau(t, 0.232, 0.43, 0.012, 0.045, 0.36);
+          v += asymGauss(t, 0.35, 0.065, 0.060, 0.16);
+          return v;
+        }
+        case 'pericarditis_st': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          // PR depression (-0.11 mV)
+          v += smoothPlateau(t, 0.105, 0.188, 0.010, 0.008, -0.11);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.07);
+          v += asymGauss(t, 0.224, 0.009, 0.010, 1.12);
+          // Concave "smiley/saddleback" ST elevation (+0.20 mV dipping slightly in middle before rising into T)
+          v += smoothPlateau(t, 0.238, 0.44, 0.012, 0.04, 0.21);
+          v += asymGauss(t, 0.31, 0.035, 0.035, -0.05); // concave dip ("smiley")
+          v += asymGauss(t, 0.425, 0.042, 0.032, 0.26);
+          return v;
+        }
+        case 'st_depression_ischemia': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.08);
+          v += asymGauss(t, 0.224, 0.009, 0.010, 1.15);
+          v += asymGauss(t, 0.248, 0.008, 0.008, -0.26);
+          // Flat horizontal ST depression (-0.23 mV)
+          v += smoothPlateau(t, 0.250, 0.395, 0.008, 0.022, -0.23);
+          v += asymGauss(t, 0.435, 0.038, 0.032, 0.20);
+          return v;
+        }
+        case 'digoxin_scoop': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.08);
+          v += asymGauss(t, 0.224, 0.009, 0.010, 1.15);
+          // Smooth rounded "Salvador Dali mustache / teacup" scooped ST + short QT
+          v += asymGauss(t, 0.315, 0.048, 0.048, -0.18);
+          v += asymGauss(t, 0.395, 0.025, 0.024, 0.10);
+          return v;
+        }
+        case 'hyperkalemia_peaked_t': {
+          if (state.hyperKStage === 2) {
+            // Moderate-Severe K+ ~7.5: flattened wide P, long PR, wide QRS, tall peaked T
+            let v = asymGauss(t, 0.065, 0.028, 0.028, 0.04);
+            v += asymGauss(t, 0.255, 0.024, 0.026, 0.92);
+            v += asymGauss(t, 0.305, 0.020, 0.024, -0.38);
+            v += asymGauss(t, 0.445, 0.024, 0.024, 0.95);
+            return v;
+          }
+          if (state.hyperKStage === 3) {
+            // Critical K+ > 8.5: Sine-wave pattern (absent P, QRS fused with T into smooth oscillation)
+            return 0.82 * Math.sin((t - 0.12) * Math.PI * 2 / 0.38);
+          }
+          // Stage 1 (default): Classic razor-sharp narrow symmetric "tented" T wave (+0.96 mV)
+          let v = asymGauss(t, 0.075, 0.020, 0.020, 0.10);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.08);
+          v += asymGauss(t, 0.224, 0.010, 0.011, 1.12);
+          v += asymGauss(t, 0.250, 0.008, 0.009, -0.24);
+          v += asymGauss(t, 0.420, 0.019, 0.019, 0.96); // narrow symmetric tent!
+          return v;
+        }
+        case 'hypokalemia_u_wave': {
+          let v = asymGauss(t, 0.075, 0.019, 0.020, 0.16);
+          v += asymGauss(t, 0.202, 0.005, 0.006, -0.08);
+          v += asymGauss(t, 0.224, 0.009, 0.010, 1.15);
+          v += asymGauss(t, 0.248, 0.008, 0.009, -0.24);
+          v += smoothPlateau(t, 0.26, 0.38, 0.015, 0.025, -0.07); // mild ST sag
+          v += asymGauss(t, 0.395, 0.036, 0.032, 0.08); // flattened T wave
+          v += asymGauss(t, 0.555, 0.042, 0.042, 0.22); // prominent U wave!
+          return v;
+        }
+        case 'ischemic_t_inversion': {
+          let v = sampleNormalBeat(t, { tScale: 0 });
+          v += asymGauss(t, 0.425, 0.034, 0.034, -0.44); // deep symmetric arrowhead inverted T
+          return v;
+        }
+        case 'long_qt': {
+          let v = sampleNormalBeat(t, { tScale: 0 });
+          // Stretched flat ST plateau + delayed T wave peaking at 0.59s (QT ~0.54s)
+          v += asymGauss(t, 0.585, 0.052, 0.044, 0.32);
+          return v;
+        }
+        case 'osborn_j': {
+          let v = sampleNormalBeat(t);
+          // Distinct positive camel-hump Osborn J-wave notch right at J-point (0.265s)
+          v += asymGauss(t, 0.265, 0.013, 0.016, 0.38);
+          return v;
+        }
+        default:
+          return sampleNormalBeat(t);
+      }
+    }
+
+    function initPathologyModule() {
+      const catBar = document.getElementById('pathCategoryBar');
+      catBar.innerHTML = PATH_CATEGORIES.map(c => `
+        <button type="button" data-pcat="${c.id}" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] font-medium transition shrink-0 ${state.pathCategory === c.id ? 'pill-active' : ''}">
+          ${c.label}
+        </button>
+      `).join('');
+      catBar.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.pathCategory = btn.dataset.pcat;
+          initPathologyModule();
+        });
+      });
+
+      renderPathologyList();
+      renderPathologyDetail();
+    }
+
+    function renderPathologyList() {
+      const q = state.pathSearch.trim().toLowerCase();
+      const filtered = PATHOLOGY_CATALOG.filter(item => {
+        const catOk = state.pathCategory === 'all' || item.cat === state.pathCategory;
+        const qOk = !q || item.name.toLowerCase().includes(q) || item.causes.toLowerCase().includes(q) || item.catLabel.toLowerCase().includes(q);
+        return catOk && qOk;
+      });
+
+      const revCount = Object.keys(state.reviewedPathology).filter(k => state.reviewedPathology[k]).length;
+      document.getElementById('pathReviewedCount').textContent = `${revCount} / ${PATHOLOGY_CATALOG.length}`;
+
+      const listEl = document.getElementById('pathListContainer');
+      if (!filtered.length) {
+        listEl.innerHTML = `<p class="text-xs text-[var(--muted-foreground)] p-3">No matching pathology found.</p>`;
+        return;
+      }
+      if (!filtered.some(f => f.id === state.selectedPathId)) {
+        state.selectedPathId = filtered[0].id;
+      }
+
+      listEl.innerHTML = filtered.map(item => {
+        const active = item.id === state.selectedPathId;
+        const done = !!state.reviewedPathology[item.id];
+        return `
+          <button type="button" data-pid="${item.id}" class="w-full text-left p-2.5 rounded-lg border border-[var(--border)] bg-[var(--content)] transition ${active ? 'pill-active' : 'hover:opacity-90'}">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-semibold leading-snug">${item.name}</span>
+              <span class="shrink-0 font-mono">${done ? '✓' : ''}</span>
+            </div>
+            <div class="text-xs opacity-80 mt-0.5">${item.catLabel} · ${item.urgency}</div>
+          </button>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedPathId = btn.dataset.pid;
+          renderPathologyList();
+          renderPathologyDetail();
+        });
+      });
+    }
+
+    function drawSinglePathComparisonCanvas(canvasId, height, mode, item) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      const { ctx, w, h } = setupHiDPICanvas(canvas, height);
+      const totalSec = 0.80; // 20mm magnified grid so 1mm boxes are super clear
+      const pxPerMm = w / (totalSec * 25);
+      const baselineY = h * 0.66;
+      const pxPerMv = 10 * pxPerMm * 0.82; // slight vertical fit headroom for 2.0mV LVH
+      drawEcgGrid(ctx, w, h, pxPerMm, state.monitorMode, 0, baselineY);
+
+      // Highlight anomaly focus zone
+      if (mode !== 'normal') {
+        const x1 = (item.focusZone[0] / totalSec) * w;
+        const x2 = (item.focusZone[1] / totalSec) * w;
+        ctx.save();
+        ctx.fillStyle = state.monitorMode ? 'rgba(250, 204, 21, 0.13)' : 'rgba(225, 29, 72, 0.11)';
+        ctx.fillRect(x1, 0, x2 - x1, h);
+        ctx.strokeStyle = state.monitorMode ? '#facc15' : '#e11d48';
+        ctx.lineWidth = 1.2;
+        ctx.setLineDash([4, 3]);
+        ctx.beginPath();
+        ctx.moveTo(x1, 0); ctx.lineTo(x1, h);
+        ctx.moveTo(x2, 0); ctx.lineTo(x2, h);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = state.monitorMode ? '#fde047' : '#be123c';
+        ctx.font = '700 12px ui-sans-serif, system-ui, sans-serif';
+        ctx.fillText(item.calloutLabel, Math.max(6, Math.min(w - 175, x1 + 4)), 16);
+        ctx.restore();
+      }
+
+      // Isoelectric TP reference dashed guide
+      ctx.save();
+      ctx.strokeStyle = state.monitorMode ? 'rgba(148,163,184,0.35)' : 'rgba(71,85,105,0.35)';
+      ctx.setLineDash([3, 3]);
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(0, baselineY); ctx.lineTo(w, baselineY); ctx.stroke();
+      ctx.restore();
+
+      // If overlay mode, draw Normal ghost reference first
+      if (mode === 'overlay') {
+        ctx.save();
+        ctx.strokeStyle = state.monitorMode ? 'rgba(148, 163, 184, 0.65)' : 'rgba(100, 116, 139, 0.65)';
+        ctx.lineWidth = 2.0;
+        ctx.setLineDash([5, 4]);
+        ctx.beginPath();
+        for (let px = 0; px <= w; px += 1.5) {
+          const t = (px / w) * totalSec;
+          const y = baselineY - sampleNormalBeat(t) * pxPerMv;
+          if (px === 0) ctx.moveTo(px, y); else ctx.lineTo(px, y);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Draw primary trace (Normal or Pathologic)
+      ctx.save();
+      if (mode === 'normal') {
+        ctx.strokeStyle = state.monitorMode ? '#4ade80' : '#1e293b';
+      } else {
+        ctx.strokeStyle = state.monitorMode ? '#38bdf8' : '#be123c';
+      }
+      ctx.lineWidth = 2.6;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      for (let px = 0; px <= w; px += 1.5) {
+        const t = (px / w) * totalSec;
+        const mv = mode === 'normal' ? sampleNormalBeat(t) : samplePathologyBeat(item.id, t);
+        const y = baselineY - mv * pxPerMv;
+        if (px === 0) ctx.moveTo(px, y); else ctx.lineTo(px, y);
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function renderPathologyDetail() {
+      const item = PATHOLOGY_CATALOG.find(p => p.id === state.selectedPathId) || PATHOLOGY_CATALOG[0];
+      document.getElementById('pathDetailBadge').textContent = item.catLabel;
+      const urg = document.getElementById('pathUrgencyBadge');
+      urg.textContent = item.urgency;
+      urg.style.background = item.urgency === 'EMERGENCY' || item.urgency === 'High Alert' ? 'var(--error)' : 'var(--secondary)';
+      urg.style.color = item.urgency === 'EMERGENCY' || item.urgency === 'High Alert' ? '#ffffff' : 'var(--secondary-foreground)';
+
+      document.getElementById('pathDetailTitle').textContent = item.name;
+      document.getElementById('pathNormalRefMetric').textContent = item.normalMetric;
+      document.getElementById('pathAbnRefMetric').textContent = item.abnMetric;
+
+      const isRev = !!state.reviewedPathology[item.id];
+      const revBtn = document.getElementById('pathMarkReviewedBtn');
+      revBtn.textContent = isRev ? '✓ Reviewed' : 'Mark Reviewed';
+      revBtn.classList.toggle('pill-active', isRev);
+
+      // Hyperkalemia stage bar visibility
+      const hkBar = document.getElementById('hyperKProgressionBar');
+      if (item.id === 'hyperkalemia_peaked_t') {
+        hkBar.classList.remove('hidden');
+        hkBar.querySelectorAll('.hk-btn').forEach(b => {
+          b.classList.toggle('pill-active', Number(b.dataset.hk) === state.hyperKStage);
+        });
+      } else {
+        hkBar.classList.add('hidden');
+      }
+
+      const sideWrap = document.getElementById('pathSideBySideWrap');
+      const overWrap = document.getElementById('pathOverlayWrap');
+      document.getElementById('pathModeSideBtn').classList.toggle('pill-active', state.pathCompareMode === 'side');
+      document.getElementById('pathModeOverlayBtn').classList.toggle('pill-active', state.pathCompareMode === 'overlay');
+
+      if (state.pathCompareMode === 'side') {
+        sideWrap.classList.remove('hidden');
+        overWrap.classList.add('hidden');
+        drawSinglePathComparisonCanvas('pathNormalCanvas', 195, 'normal', item);
+        drawSinglePathComparisonCanvas('pathAbnormalCanvas', 195, 'abnormal', item);
+      } else {
+        sideWrap.classList.add('hidden');
+        overWrap.classList.remove('hidden');
+        drawSinglePathComparisonCanvas('pathOverlayCanvas', 215, 'overlay', item);
+      }
+
+      document.getElementById('pathClinicalCards').innerHTML = `
+        <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+          <div class="font-bold text-[var(--foreground)]">What Changed vs. Normal Counterpart</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">${item.whatChanged}</p>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+          <div class="font-bold text-[var(--foreground)]">Exact ECG Diagnostic Criteria</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">${item.criteria}</p>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+          <div class="font-bold text-[var(--foreground)]">Common Clinical Causes</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">${item.causes}</p>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+          <div class="font-bold text-[var(--foreground)]">Don't Confuse With / Clinical Pearl</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">${item.dontConfuse}</p>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 6. MODULE 4: 17-RHYTHM LIVE SIMULATOR, BEAT SCHEDULER & DIGITAL CALIPERS
+    // =========================================================================
+    const RHYTHM_CATALOG = [
+      {
+        id: 'nsr', group: 'Sinus Rhythms', name: 'Normal Sinus Rhythm', tag: 'Normal',
+        minBpm: 60, maxBpm: 100, defBpm: 75, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Healthy baseline rhythm originating from the SA node.',
+        step1: '60–100 BPM', step2: 'Regular R–R intervals', step3: 'Upright, smooth P before every QRS (1:1)',
+        step4: 'Normal 0.12–0.20 s (constant)', step5: 'Narrow < 0.12 s (< 3 small boxes)',
+        mechanism: 'SA node fires regularly → atria → AV node pause → rapid His–Purkinje ventricular activation.',
+        action: 'Normal physiologic finding—no arrhythmia intervention needed.'
+      },
+      {
+        id: 'sinus_brady', group: 'Sinus Rhythms', name: 'Sinus Bradycardia', tag: 'Slow',
+        minBpm: 35, maxBpm: 58, defBpm: 44, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Normal sinus conduction pathway firing slower than 60 BPM.',
+        step1: '< 60 BPM', step2: 'Regular R–R intervals', step3: 'Upright sinus P before every QRS (1:1)',
+        step4: 'Normal 0.12–0.20 s', step5: 'Narrow < 0.12 s',
+        mechanism: 'Slowed SA node automaticity (athletic conditioning, sleep, vagal tone, beta-blockers, hypothyroidism, inferior MI).',
+        action: 'If asymptomatic (e.g., athlete/sleep): observe. If unstable (hypotension, altered mental status, shock): IV Atropine → Transcutaneous pacing / dopamine or epinephrine infusion.'
+      },
+      {
+        id: 'sinus_tachy', group: 'Sinus Rhythms', name: 'Sinus Tachycardia', tag: 'Fast',
+        minBpm: 102, maxBpm: 160, defBpm: 126, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Physiologic SA node acceleration responding to demand or stress.',
+        step1: '101–160 BPM (gradual onset/offset)', step2: 'Regular R–R', step3: 'Upright sinus P before every QRS (may climb onto prior T at high rates)',
+        step4: 'Normal 0.12–0.20 s', step5: 'Narrow < 0.12 s',
+        mechanism: 'Sympathetic surge / vagal withdrawal driven by fever, pain, hypovolemia, sepsis, PE, hypoxia, anemia, or anxiety.',
+        action: 'NEVER "shock" or blindly rate-control sinus tachycardia—find and treat the underlying cause (fluids, analgesia, antipyretics, oxygen, source control)!'
+      },
+      {
+        id: 'afib', group: 'Atrial & SVT', name: 'Atrial Fibrillation (AFib)', tag: 'Irregular',
+        minBpm: 55, maxBpm: 160, defBpm: 108, rhythmType: 'irregular', qrsType: 'narrow',
+        subtitle: 'Chaotic atrial quivering with an irregularly irregular ventricular response.',
+        step1: 'Variable (controlled <100; RVR >100 BPM)', step2: 'Irregularly Irregular (no repeating pattern)', step3: 'ABSENT P-waves; wavy fibrillatory (f) baseline',
+        step4: 'Not measurable (no P-waves)', step5: 'Narrow < 0.12 s (unless BBB)',
+        mechanism: 'Hundreds of chaotic atrial micro-reentrant wavelets (350–600/min) bombard the AV node, which conducts intermittently.',
+        action: 'Assess stability (synchronized cardioversion if unstable), rate control (beta-blocker / diltiazem), and stroke risk assessment (CHA2DS2-VASc anticoagulation).'
+      },
+      {
+        id: 'aflutter', group: 'Atrial & SVT', name: 'Atrial Flutter (Sawtooth)', tag: 'Atrial Macro-Reentry',
+        minBpm: 75, maxBpm: 150, defBpm: 75, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Classic 300/min sawtooth flutter (F) waves with 4:1, 3:1, or 2:1 AV conduction.',
+        step1: 'Atrial ~300/min; Ventricular ~75 (4:1), 100 (3:1), or 150 BPM (2:1)', step2: 'Regular (or regularly irregular if block varies)', step3: 'Continuous Sawtooth "F" waves (1 tooth per large box)',
+        step4: 'Not true PR (fixed F-to-QRS relationship)', step5: 'Narrow < 0.12 s',
+        mechanism: 'Single rapid macro-reentrant circuit spinning around the right atrium (cavotricuspid isthmus) at ~300/min.',
+        action: 'Clinical tip: Any razor-regular narrow tachycardia locked right near 150 BPM = suspect Atrial Flutter with 2:1 block! Manage rate/rhythm + anticoagulation similar to AFib.'
+      },
+      {
+        id: 'svt', group: 'Atrial & SVT', name: 'Supraventricular Tachycardia (SVT / AVNRT)', tag: 'Rapid Narrow',
+        minBpm: 155, maxBpm: 220, defBpm: 186, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Abrupt-onset ("light-switch") rapid regular narrow-complex tachycardia.',
+        step1: '150–220+ BPM', step2: 'Razor-Regular R–R', step3: 'Buried inside QRS (invisible) or tiny retrograde pseudo-r\'/s notch',
+        step4: 'Not measurable', step5: 'Narrow < 0.12 s',
+        mechanism: 'Re-entrant loop inside or adjacent to the AV node spinning rapidly and activating atria & ventricles simultaneously.',
+        action: 'Stable: Vagal maneuvers (modified Valsalva) → Rapid IV Adenosine push (6 mg → 12 mg). Unstable: Immediate Synchronized Cardioversion.'
+      },
+      {
+        id: 'junctional', group: 'Atrial & SVT', name: 'Junctional Rhythm', tag: 'AV Backup',
+        minBpm: 40, maxBpm: 95, defBpm: 48, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Backup pacemaker in the AV junction with absent or inverted retrograde P-waves.',
+        step1: '40–60 BPM (Escape) or 60–100 BPM (Accelerated Junctional)', step2: 'Regular R–R', step3: 'Inverted (retrograde) in Lead II just before/after QRS, or hidden inside QRS',
+        step4: 'Short < 0.12 s (if P precedes QRS)', step5: 'Narrow < 0.12 s',
+        mechanism: 'SA node fails or slows below AV junctional intrinsic rate (40–60 BPM), or digoxin toxicity accelerates AV junction.',
+        action: 'Never suppress a slow junctional ESCAPE rhythm with antiarrhythmics (it is keeping the patient alive!). Check for digoxin toxicity, ischemia, or sinus node dysfunction.'
+      },
+      {
+        id: 'avb_1', group: 'AV Conduction Blocks', name: '1st-Degree AV Block', tag: 'AV Delay',
+        minBpm: 55, maxBpm: 95, defBpm: 68, rhythmType: 'regular', qrsType: 'narrow',
+        subtitle: 'Every P-wave conducts, with a fixed PR delay > 0.20 s (> 1 large box).',
+        step1: '60–100 BPM (depends on sinus rate)', step2: 'Regular R–R', step3: 'Normal upright P before every QRS (1:1)',
+        step4: 'PROLONGED > 0.20 s (here 0.29 s) and CONSTANT', step5: 'Narrow < 0.12 s',
+        mechanism: 'Delayed impulse transit through the AV node without dropped beats.',
+        action: 'Usually benign—review AV-nodal blocking drugs (beta-blockers, CCBs, digoxin) and monitor.'
+      },
+      {
+        id: 'avb_2_1', group: 'AV Conduction Blocks', name: '2nd-Degree AV Block Type I (Wenckebach)', tag: 'Grouped Beating',
+        minBpm: 65, maxBpm: 95, defBpm: 76, rhythmType: 'irregular', qrsType: 'narrow',
+        subtitle: '"Longer, longer, longer, DROP!" — Progressive PR lengthening until a P fails to conduct.',
+        step1: 'Atrial rate normal; Ventricular rate slightly slower', step2: 'Regularly Irregular (repeating clusters of 3 beats + pause)', step3: 'Upright P-waves march regularly; more P-waves than QRS (4:3)',
+        step4: 'Progressively lengthens (0.17 s → 0.25 s → 0.34 s → Dropped QRS)', step5: 'Narrow < 0.12 s',
+        mechanism: 'Progressive fatigue of AV nodal cells until one impulse hits refractory tissue, allowing the node to recover.',
+        action: 'Usually supra-Hisian (at AV node) and transient (inferior MI, vagal tone, meds). Observe if stable; Atropine if symptomatic.'
+      },
+      {
+        id: 'avb_2_2', group: 'AV Conduction Blocks', name: '2nd-Degree AV Block Type II (Mobitz II)', tag: 'High Alert',
+        minBpm: 65, maxBpm: 90, defBpm: 75, rhythmType: 'irregular', qrsType: 'narrow',
+        subtitle: 'CONSTANT PR interval on conducted beats with sudden, unpredictable dropped QRS complexes.',
+        step1: 'Atrial 65–90; Ventricular slower (e.g., 3:2 or 2:1 conduction)', step2: 'Regularly Irregular (or regular in fixed 2:1)', step3: 'Regular upright P-waves; intermittent P with NO QRS after it',
+        step4: 'CONSTANT on all conducted beats (0.16 s) — NO prior lengthening!', step5: 'Narrow or Wide (often infra-Hisian BBB)',
+        mechanism: 'Structural disease below the AV node (Bundle of His / bundle branches) causing all-or-none conduction failure.',
+        action: 'DANGEROUS—high risk of sudden progression to Complete Heart Block / Asystole! Prepare Transcutaneous Pacing + Cardiology consult for permanent pacemaker (Atropine is often ineffective).'
+      },
+      {
+        id: 'avb_3', group: 'AV Conduction Blocks', name: '3rd-Degree (Complete) AV Block', tag: 'EMERGENCY',
+        minBpm: 30, maxBpm: 50, defBpm: 38, rhythmType: 'regular', qrsType: 'wide',
+        subtitle: 'Total AV dissociation: P-waves and wide ventricular escape beats march independently.',
+        step1: 'Atrial ~85 BPM; Ventricular escape 30–45 BPM', step2: 'P–P is regular AND R–R is regular, at two independent rates!', step3: 'P-waves march right through QRS and T waves with zero relationship',
+        step4: 'Completely variable / chaotic (true AV dissociation)', step5: 'Wide ≥ 0.12 s (ventricular escape) or narrow (high junctional escape)',
+        mechanism: 'Zero electrical communication between atria and ventricles; life depends on a slow ventricular escape focus.',
+        action: 'Medical emergency: Apply Transcutaneous Pacing pads immediately, prepare permanent pacemaker implantation.'
+      },
+      {
+        id: 'pvc_freq', group: 'Ventricular & Arrest', name: 'Sinus Rhythm with Frequent PVCs', tag: 'Ectopy',
+        minBpm: 60, maxBpm: 95, defBpm: 74, rhythmType: 'irregular', qrsType: 'wide',
+        subtitle: 'Normal sinus beats interrupted by early, wide, bizarre Premature Ventricular Contractions.',
+        step1: 'Underlying rate 60–95 BPM', step2: 'Regular sinus interrupted by early PVC + compensatory pause', step3: 'Normal P on sinus beats; NO P-wave before the PVC',
+        step4: 'Normal on sinus beats; none on PVC', step5: 'Sinus = Narrow; PVC = Wide & bizarre (≥ 0.12 s) with discordant T-wave',
+        mechanism: 'Irritable ectopic ventricular focus fires prematurely ahead of the SA node.',
+        action: 'Check electrolytes (K+, Mg2+), hypoxia, ischemia, stimulants. Red flags: ≥ 3 PVCs in a row (= VTach), multifocal PVCs, or R-on-T phenomenon!'
+      },
+      {
+        id: 'vtach', group: 'Ventricular & Arrest', name: 'Monomorphic Ventricular Tachycardia (VTach)', tag: 'EMERGENCY',
+        minBpm: 140, maxBpm: 210, defBpm: 170, rhythmType: 'regular', qrsType: 'wide',
+        subtitle: 'Rapid, regular run of wide uniform ventricular complexes—potentially lethal!',
+        step1: '140–220 BPM', step2: 'Mostly Regular', step3: 'Absent or AV-dissociated P-waves buried in wide complexes',
+        step4: 'Not applicable', step5: 'WIDE ≥ 0.12 s (typically 0.14–0.20 s), uniform morphology',
+        mechanism: 'Re-entrant ventricular scar circuit (post-MI, cardiomyopathy) firing rapidly.',
+        action: 'FIRST CHECK A PULSE! Pulseless VT = Immediate Defibrillation + CPR (ACLS shockable!). Stable with pulse = Antiarrhythmic (Amiodarone/Procainamide) or elective cardioversion; Unstable with pulse = Synchronized Cardioversion.'
+      },
+      {
+        id: 'torsades', group: 'Ventricular & Arrest', name: 'Torsades de Pointes (Polymorphic VT)', tag: 'EMERGENCY',
+        minBpm: 180, maxBpm: 230, defBpm: 205, rhythmType: 'irregular', qrsType: 'wide',
+        subtitle: '"Twisting of the points" — Wide QRS peaks wax and wane around the baseline.',
+        step1: '180–250 BPM', step2: 'Rapid oscillatory spindle modulation', step3: 'None visible',
+        step4: 'None (preceded by Prolonged QT in sinus rhythm!)', step5: 'WIDE ≥ 0.12 s with polarity twisting smoothly up and down',
+        mechanism: 'Early afterdepolarizations (R-on-T) triggered by Prolonged QT interval.',
+        action: 'Unstable/Pulseless: Immediate Defibrillation (unsynchronized!). First-line specific pharmacotherapy: IV Magnesium Sulfate (1–2 g IV) + correct K+ + stop QT-prolonging drugs!'
+      },
+      {
+        id: 'vfib', group: 'Ventricular & Arrest', name: 'Ventricular Fibrillation (VFib)', tag: 'CARDIAC ARREST',
+        minBpm: 0, maxBpm: 0, defBpm: 0, fixedBpm: true, rhythmType: 'none', qrsType: 'none',
+        subtitle: 'Chaotic, uncoordinated ventricular quivering with ZERO cardiac output.',
+        step1: 'Indeterminate / 0 mechanical pulse', step2: 'Completely chaotic oscillations', step3: 'Absent',
+        step4: 'Absent', step5: 'No organized QRS complexes—coarse or fine fibrillatory waves',
+        mechanism: 'Multiple chaotic ventricular wavelets; ventricles quiver like a "bag of worms" without pumping blood.',
+        action: 'CARDIAC ARREST (SHOCKABLE): Immediate High-Quality CPR + Unsynchronized Defibrillation + Epinephrine / Amiodarone per ACLS!'
+      },
+      {
+        id: 'vpaced', group: 'Ventricular & Arrest', name: 'Ventricular Paced Rhythm', tag: 'Pacemaker',
+        minBpm: 60, maxBpm: 90, defBpm: 70, rhythmType: 'regular', qrsType: 'wide',
+        subtitle: 'Sharp vertical pacemaker spike immediately capturing a wide ventricular QRS.',
+        step1: 'Programmed rate (typically 60–80 BPM)', step2: 'Strictly Regular', step3: 'May be absent or dissociated (VVI) or atrial-sensed/paced',
+        step4: 'Replaced by vertical Pacemaker Spike right before QRS', step5: 'WIDE ≥ 0.12 s (RV lead depolarizes ventricles cell-to-cell like LBBB)',
+        mechanism: 'Implanted ventricular pacemaker electrode delivers a brief electrical pulse ("spike") achieving 1:1 myocardial capture.',
+        action: 'Verify 1:1 Capture (every spike followed by a wide QRS) and Proper Sensing (no spikes firing dangerously onto T-waves).'
+      },
+      {
+        id: 'asystole', group: 'Ventricular & Arrest', name: 'Ventricular Asystole', tag: 'CARDIAC ARREST',
+        minBpm: 0, maxBpm: 0, defBpm: 0, fixedBpm: true, rhythmType: 'none', qrsType: 'none',
+        subtitle: 'Absence of ventricular electrical activity ("flatline" with subtle baseline drift).',
+        step1: '0 BPM (No pulse)', step2: 'Absent', step3: 'Absent (occasionally lone "P-wave asystole" if total block with zero escape)',
+        step4: 'Absent', step5: 'Absent — nearly flat undulating baseline',
+        mechanism: 'Complete cessation of cardiac electrical and mechanical output (end-stage hypoxia, acidosis, arrest).',
+        action: 'CARDIAC ARREST (NON-SHOCKABLE!): Confirm in 2 leads & check cable connections → Immediate High-Quality CPR + Early IV Epinephrine + treat reversible H\'s & T\'s. Do NOT defibrillate asystole!'
+      }
+    ];
+
+    // Precomputed deterministic 140-second schedule cache
+    let activeSchedule = null;
+    let normalRefSchedule = null;
+
+    function buildRhythmSchedule(rhythmId, bpmInput) {
+      const meta = RHYTHM_CATALOG.find(r => r.id === rhythmId) || RHYTHM_CATALOG[0];
+      const bpm = meta.fixedBpm ? 0 : Math.max(25, bpmInput || meta.defBpm);
+      const duration = 140;
+      const beats = [];
+      const atrialP = []; // used when P waves march independently (3rd-degree AVB, Mobitz, Wenckebach)
+
+      if (rhythmId === 'vfib' || rhythmId === 'asystole') {
+        return { rhythmId, bpm: 0, beats, atrialP };
+      }
+
+      if (rhythmId === 'avb_3') {
+        // Independent atrial schedule at 86 BPM + independent wide ventricular escape at `bpm` (default 38)
+        const pp = 60 / 86;
+        for (let t = 0.1; t < duration; t += pp) atrialP.push({ t });
+        const rr = 60 / bpm;
+        for (let t = 0.42; t < duration; t += rr) {
+          beats.push({ t, kind: 'wide_escape', label: 'Escape QRS' });
+        }
+        return { rhythmId, bpm, beats, atrialP };
+      }
+
+      if (rhythmId === 'afib') {
+        // Deterministic pseudo-random irregular R-R multipliers around 60/bpm
+        const meanRR = 60 / bpm;
+        const mults = [0.72, 1.28, 0.84, 1.42, 0.68, 1.05, 1.33, 0.77, 0.92, 1.18, 0.64, 1.22, 0.89];
+        let t = 0.15;
+        let idx = 0;
+        while (t < duration) {
+          beats.push({ t, kind: 'afib_qrs', noP: true, pr: 0.12 });
+          t += Math.max(0.28, meanRR * mults[idx % mults.length]);
+          idx++;
+        }
+        return { rhythmId, bpm, beats, atrialP };
+      }
+
+      if (rhythmId === 'aflutter') {
+        // Sawtooth F-waves run at 300/min (period = 0.20s). Snap conduction ratio to closest integer (4:1=75, 3:1=100, 2:1=150)
+        const ratio = bpm >= 125 ? 2 : (bpm >= 88 ? 3 : 4);
+        const effBpm = Math.round(300 / ratio);
+        const rr = ratio * 0.20;
+        for (let t = 0.18; t < duration; t += rr) {
+          beats.push({ t, kind: 'flutter_qrs', noP: true, pr: 0.08, ratio });
+        }
+        return { rhythmId, bpm: effBpm, beats, atrialP };
+      }
+
+      if (rhythmId === 'avb_2_1') {
+        // Wenckebach 4:3 cycle — regular atrial P every PP = 60/bpm; PR = 0.17 -> 0.25 -> 0.34 -> DROPPED
+        const pp = 60 / bpm;
+        const prs = [0.17, 0.25, 0.34, null];
+        let idx = 0;
+        for (let t = 0.12; t < duration; t += pp) {
+          const pr = prs[idx % 4];
+          if (pr === null) {
+            beats.push({ t, kind: 'p_only', droppedQrs: true, pr: 0.20, label: 'Dropped QRS' });
+          } else {
+            beats.push({ t, kind: 'normal', pr, label: `PR ${(pr * 1000).toFixed(0)}ms` });
+          }
+          idx++;
+        }
+        return { rhythmId, bpm: Math.round(bpm * 0.75), beats, atrialP };
+      }
+
+      if (rhythmId === 'avb_2_2') {
+        // Mobitz II 3:2 cycle — constant PR = 0.16s, every 3rd P wave suddenly drops QRS!
+        const pp = 60 / bpm;
+        let idx = 0;
+        for (let t = 0.12; t < duration; t += pp) {
+          if (idx % 3 === 2) {
+            beats.push({ t, kind: 'p_only', droppedQrs: true, pr: 0.16, label: 'Dropped QRS' });
+          } else {
+            beats.push({ t, kind: 'normal', pr: 0.16, label: 'PR 160ms' });
+          }
+          idx++;
+        }
+        return { rhythmId, bpm: Math.round((bpm * 2) / 3), beats, atrialP };
+      }
+
+      if (rhythmId === 'pvc_freq') {
+        // Every 3rd beat is an early PVC at 0.62*RR followed by 1.38*RR compensatory pause
+        const rr = 60 / bpm;
+        let t = 0.15;
+        let idx = 0;
+        while (t < duration) {
+          if (idx % 3 === 2) {
+            beats.push({ t, kind: 'pvc', label: 'PVC' });
+            t += rr * 1.38;
+          } else {
+            beats.push({ t, kind: 'normal', pr: 0.16 });
+            t += (idx % 3 === 1) ? rr * 0.62 : rr;
+          }
+          idx++;
+        }
+        return { rhythmId, bpm, beats, atrialP };
+      }
+
+      // Regular beat-based rhythms (NSR, Brady, Tachy, SVT, Junctional, 1st-deg AVB, VTach, Torsades, VPaced)
+      const rr = 60 / bpm;
+      let idx = 0;
+      for (let t = 0.14; t < duration; t += rr) {
+        if (rhythmId === 'avb_1') {
+          beats.push({ t, kind: 'normal', pr: 0.29 });
+        } else if (rhythmId === 'svt') {
+          beats.push({ t, kind: 'svt', noP: true, pr: 0.06 });
+        } else if (rhythmId === 'junctional') {
+          beats.push({ t, kind: 'junctional', pr: 0.09, pPolarity: -1 });
+        } else if (rhythmId === 'vtach') {
+          beats.push({ t, kind: 'vtach' });
+        } else if (rhythmId === 'torsades') {
+          beats.push({ t, kind: 'torsades', idx });
+        } else if (rhythmId === 'vpaced') {
+          beats.push({ t, kind: 'vpaced' });
+        } else {
+          beats.push({ t, kind: 'normal', pr: 0.16 });
+        }
+        idx++;
+      }
+      return { rhythmId, bpm, beats, atrialP };
+    }
+
+    function sampleRhythmAt(sched, t) {
+      const id = sched.rhythmId;
+      if (id === 'asystole') {
+        return 0.014 * Math.sin(t * 2.1) + 0.008 * Math.cos(t * 5.3);
+      }
+      if (id === 'vfib') {
+        const env = 0.58 + 0.32 * Math.sin(t * 1.9) * Math.cos(t * 0.85);
+        return env * (
+          0.34 * Math.sin(t * 23.5) +
+          0.26 * Math.sin(t * 31.2 + 1.3) +
+          0.19 * Math.cos(t * 17.8 + 0.6) +
+          0.14 * Math.sin(t * 41.7)
+        );
+      }
+
+      let v = 0;
+      // Continuous backgrounds (AFib f-waves or AFlutter 300/min sawtooth F-waves)
+      if (id === 'afib') {
+        v += 0.034 * Math.sin(t * 43.0) + 0.024 * Math.sin(t * 68.5 + 0.9) + 0.018 * Math.cos(t * 97.2) + 0.015 * Math.sin(t * 27.4);
+      } else if (id === 'aflutter') {
+        // Asymmetric 5 Hz (period 0.20s = 300/min) sawtooth wave
+        const ph = ((t % 0.20) + 0.20) % 0.20 / 0.20;
+        const saw = ph < 0.72 ? (0.12 - 0.30 * (ph / 0.72)) : (-0.18 + 0.30 * ((ph - 0.72) / 0.28));
+        v += saw;
+      }
+
+      // Independent atrial P-waves (Complete Heart Block)
+      if (sched.atrialP && sched.atrialP.length) {
+        const pp = 60 / 86;
+        const approxIdx = Math.floor((t - 0.1) / pp);
+        for (let i = Math.max(0, approxIdx - 1); i <= Math.min(sched.atrialP.length - 1, approxIdx + 1); i++) {
+          const dt = t - sched.atrialP[i].t;
+          if (dt >= -0.05 && dt <= 0.16) {
+            v += asymGauss(dt, 0.05, 0.019, 0.020, 0.17);
+          }
+        }
+      }
+
+      // Binary search beats near t
+      const beats = sched.beats;
+      let lo = 0, hi = beats.length - 1;
+      while (lo < hi) {
+        const mid = (lo + hi) >> 1;
+        if (beats[mid].t < t - 0.85) lo = mid + 1; else hi = mid;
+      }
+
+      for (let i = Math.max(0, lo - 1); i < beats.length; i++) {
+        const b = beats[i];
+        const dt = t - b.t;
+        if (dt < -0.06) break;
+        if (dt > 0.85) continue;
+
+        if (b.kind === 'normal' || b.kind === 'p_only') {
+          v += sampleNormalBeat(dt, { pr: b.pr, droppedQrs: b.droppedQrs, tScale: sched.bpm > 115 ? 0.78 : 1 });
+        } else if (b.kind === 'afib_qrs' || b.kind === 'flutter_qrs') {
+          v += sampleNormalBeat(dt, { noP: true, pr: b.pr, tScale: id === 'aflutter' ? 0.45 : 0.85 });
+        } else if (b.kind === 'svt') {
+          v += sampleNormalBeat(dt, { noP: true, pr: 0.05, tScale: 0.68, tShift: -0.055 });
+        } else if (b.kind === 'junctional') {
+          v += sampleNormalBeat(dt, { pr: 0.095, pPolarity: -1 });
+        } else if (b.kind === 'wide_escape' || b.kind === 'pvc') {
+          v += sampleWideVentricularBeat(dt, 0.04, 1, b.kind === 'pvc' ? 1.05 : 0.92);
+        } else if (b.kind === 'vtach') {
+          v += sampleWideVentricularBeat(dt, 0.02, 1, 0.95);
+        } else if (b.kind === 'torsades') {
+          // Twisting spindle polarity around baseline
+          const twist = Math.cos(b.t * 2.65);
+          const pol = twist >= 0 ? 1 : -1;
+          const amp = 0.35 + 0.72 * Math.abs(twist);
+          v += sampleWideVentricularBeat(dt, 0.01, pol, amp);
+        } else if (b.kind === 'vpaced') {
+          // Sharp vertical pacemaker spike at dt = 0.03s followed immediately by wide LBBB-like QRS
+          v += asymGauss(dt, 0.030, 0.0018, 0.0018, 1.05);
+          v += asymGauss(dt, 0.034, 0.0018, 0.002, -0.25);
+          v += sampleWideVentricularBeat(dt, 0.035, -0.88, 0.92);
+        }
+      }
+      return v;
+    }
+
+    // Render any 6.0-second ECG strip (static or scrolling) with optional Wave Labels & Digital Calipers
+    function renderSixSecStripCanvas(canvasId, height, sched, startSec, opts = {}) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas || !sched) return;
+      const { ctx, w, h } = setupHiDPICanvas(canvas, height);
+
+      // 8 mm left calibration gutter + 150 mm (6.0 s at 25 mm/s) strip = 158 mm total width!
+      const totalMm = 158;
+      const pxPerMm = w / totalMm;
+      const stripOriginX = 8 * pxPerMm;
+      const pxPerSec = 25 * pxPerMm;
+      const baselineY = h * 0.60;
+      const pxPerMv = 10 * pxPerMm * 0.85;
+
+      drawEcgGrid(ctx, w, h, pxPerMm, state.monitorMode, stripOriginX, baselineY);
+      drawCalibrationPulse(ctx, 0.6 * pxPerMm, baselineY, pxPerMm, state.monitorMode);
+
+      // Top 3-second timing ticks (0s, 3s, 6s — teaches 6-second strip method!)
+      ctx.save();
+      ctx.fillStyle = state.monitorMode ? '#86efac' : '#9f1239';
+      ctx.strokeStyle = ctx.fillStyle;
+      ctx.lineWidth = 1.6;
+      ctx.font = '700 12px ui-monospace, monospace';
+      [0, 3, 6].forEach(secMark => {
+        const tx = stripOriginX + secMark * pxPerSec;
+        if (tx <= w - 2) {
+          ctx.beginPath(); ctx.moveTo(tx, 0); ctx.lineTo(tx, 8); ctx.stroke();
+          const labelX = secMark === 6 ? tx - 24 : tx + 3;
+          ctx.fillText(`${secMark}s`, labelX, 14);
+        }
+      });
+      ctx.restore();
+
+      // Trace waveform across 0..6.0s
+      ctx.save();
+      ctx.strokeStyle = state.monitorMode ? '#4ade80' : '#111827';
+      ctx.lineWidth = 2.1;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      const maxPx = w - stripOriginX;
+      for (let dx = 0; dx <= maxPx; dx += 1.4) {
+        const t = startSec + dx / pxPerSec;
+        const mv = sampleRhythmAt(sched, t);
+        const y = baselineY - mv * pxPerMv;
+        const x = stripOriginX + dx;
+        if (dx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+      ctx.restore();
+
+      // Optional Wave Annotations (P, QRS, T, Spike, Dropped QRS, F)
+      if (opts.showLabels) {
+        ctx.save();
+        ctx.font = '700 12px ui-monospace, monospace';
+        const endSec = startSec + 6.05;
+
+        // Independent P waves (3rd-degree AV block)
+        if (sched.atrialP && sched.atrialP.length) {
+          ctx.fillStyle = state.monitorMode ? '#fde047' : '#b45309';
+          sched.atrialP.forEach(p => {
+            if (p.t >= startSec - 0.05 && p.t <= endSec) {
+              const px = stripOriginX + (p.t + 0.05 - startSec) * pxPerSec;
+              if (px > stripOriginX + 4 && px < w - 14) ctx.fillText('P', px - 4, 28);
+            }
+          });
+        }
+
+        sched.beats.forEach(b => {
+          if (b.t < startSec - 0.3 || b.t > endSec) return;
+          if (b.droppedQrs) {
+            const px = stripOriginX + (b.t + 0.07 - startSec) * pxPerSec;
+            const dx = stripOriginX + (b.t + 0.25 - startSec) * pxPerSec;
+            ctx.fillStyle = state.monitorMode ? '#fde047' : '#b45309';
+            if (px > stripOriginX && px < w - 15) ctx.fillText('P', px - 4, baselineY - 22);
+            ctx.fillStyle = '#ef4444';
+            if (dx > stripOriginX && dx < w - 65) ctx.fillText('✕ Drop', dx - 12, baselineY + 22);
+          } else if (b.kind === 'normal' || b.kind === 'junctional') {
+            const pX = stripOriginX + (b.t + 0.075 - startSec) * pxPerSec;
+            const rX = stripOriginX + (b.t + 0.03 + b.pr + 0.034 - startSec) * pxPerSec;
+            const tX = stripOriginX + (b.t + 0.03 + b.pr + 0.235 - startSec) * pxPerSec;
+            ctx.fillStyle = state.monitorMode ? '#fde047' : '#b45309';
+            if (pX > stripOriginX + 4 && pX < w - 14) ctx.fillText(b.kind === 'junctional' ? 'P↓' : 'P', pX - 4, b.kind === 'junctional' ? baselineY + 24 : baselineY - 22);
+            ctx.fillStyle = state.monitorMode ? '#86efac' : '#1e3a8a';
+            if (rX > stripOriginX + 4 && rX < w - 24) ctx.fillText('QRS', rX - 11, 27);
+            ctx.fillStyle = state.monitorMode ? '#6ee7b7' : '#047857';
+            if (tX > stripOriginX + 4 && tX < w - 14) ctx.fillText('T', tX - 4, baselineY - 34);
+          } else if (b.kind === 'pvc') {
+            const rX = stripOriginX + (b.t + 0.085 - startSec) * pxPerSec;
+            ctx.fillStyle = '#ef4444';
+            if (rX > stripOriginX + 4 && rX < w - 28) ctx.fillText('PVC', rX - 11, 26);
+          } else if (b.kind === 'vpaced') {
+            const sX = stripOriginX + (b.t + 0.03 - startSec) * pxPerSec;
+            ctx.fillStyle = state.monitorMode ? '#38bdf8' : '#7c3aed';
+            if (sX > stripOriginX + 4 && sX < w - 36) ctx.fillText('Spike', sX - 14, 26);
+          } else if (b.kind === 'wide_escape') {
+            const rX = stripOriginX + (b.t + 0.085 - startSec) * pxPerSec;
+            ctx.fillStyle = '#ef4444';
+            if (rX > stripOriginX + 4 && rX < w - 36) ctx.fillText('Esc', rX - 10, 26);
+          }
+        });
+        ctx.restore();
+      }
+
+      // Optional Interactive Draggable Digital Calipers
+      if (opts.calipers) {
+        const c1X = stripOriginX + opts.c1Sec * pxPerSec;
+        const c2X = stripOriginX + opts.c2Sec * pxPerSec;
+        const leftX = Math.min(c1X, c2X);
+        const rightX = Math.max(c1X, c2X);
+
+        ctx.save();
+        ctx.fillStyle = 'rgba(37, 99, 235, 0.14)';
+        ctx.fillRect(leftX, 0, rightX - leftX, h);
+
+        // Horizontal measurement crossbar
+        const midY = 36;
+        ctx.strokeStyle = '#2563eb';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(leftX, midY); ctx.lineTo(rightX, midY);
+        ctx.stroke();
+
+        // Two caliper legs + grab handles
+        [c1X, c2X].forEach((cx, idx) => {
+          ctx.strokeStyle = '#2563eb';
+          ctx.lineWidth = 2.2;
+          ctx.beginPath(); ctx.moveTo(cx, 0); ctx.lineTo(cx, h); ctx.stroke();
+          // Handle pill
+          ctx.fillStyle = '#2563eb';
+          ctx.beginPath();
+          ctx.roundRect(cx - 13, 18, 26, 20, 5);
+          ctx.fill();
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '700 12px ui-monospace, monospace';
+          ctx.fillText(`C${idx + 1}`, cx - 8, 32);
+        });
+
+        const dt = Math.abs(opts.c2Sec - opts.c1Sec);
+        const boxes = dt / 0.04;
+        const label = `${(dt * 1000).toFixed(0)} ms (${boxes.toFixed(1)} sm boxes)`;
+        ctx.fillStyle = '#1d4ed8';
+        ctx.fillRect(Math.max(stripOriginX, (leftX + rightX) / 2 - 76), h - 24, 152, 20);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '700 12px ui-monospace, monospace';
+        ctx.fillText(label, Math.max(stripOriginX + 5, (leftX + rightX) / 2 - 70), h - 10);
+        ctx.restore();
+      }
+
+      // Store geometry on canvas element for pointer-event caliper dragging
+      canvas._stripGeom = { stripOriginX, pxPerSec, w };
+    }
+
+    function renderStaticSixSecStrip(canvasId, sched, height = 160, showLabels = false) {
+      renderSixSecStripCanvas(canvasId, height, sched, 1.0, { showLabels });
+    }
+
+    function formatCaliperReadout(c1, c2) {
+      const dt = Math.abs(c2 - c1);
+      const smallBoxes = dt / 0.04;
+      const largeBoxes = smallBoxes / 5;
+      const impliedBpm = dt > 0.18 ? `${Math.round(60 / dt)} BPM if R–R` : 'Interval span';
+      let hint = '';
+      if (dt >= 0.05 && dt < 0.12) hint = ' · Narrow QRS range (<120 ms)';
+      else if (dt >= 0.12 && dt <= 0.20) hint = ' · Normal PR / Wide QRS range (120–200 ms)';
+      else if (dt > 0.20 && dt < 0.36) hint = ' · Prolonged PR (>200 ms) or Rapid R–R';
+      return `Calipers: ${dt.toFixed(2)} s (${Math.round(dt * 1000)} ms) · ${smallBoxes.toFixed(1)} small (${largeBoxes.toFixed(2)} large) · ${impliedBpm}${hint}`;
+    }
+
+    // Bind pointer dragging for Digital Calipers on both Rhythm Lab & Quiz canvases
+    function attachCaliperDragEvents(canvasId, getCaliperState, setCaliperState, onMoveCallback) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      let activeLeg = null;
+
+      function xToSec(clientX) {
+        const rect = canvas.getBoundingClientRect();
+        const geom = canvas._stripGeom || { stripOriginX: 35, pxPerSec: 110 };
+        const xCss = clientX - rect.left;
+        const sec = (xCss - geom.stripOriginX) / geom.pxPerSec;
+        return Math.max(0.02, Math.min(5.95, sec));
+      }
+
+      canvas.addEventListener('pointerdown', (e) => {
+        const cs = getCaliperState();
+        if (!cs.enabled) return;
+        const sec = xToSec(e.clientX);
+        const d1 = Math.abs(sec - cs.c1);
+        const d2 = Math.abs(sec - cs.c2);
+        if (Math.min(d1, d2) < 0.35) {
+          activeLeg = d1 <= d2 ? 1 : 2;
+          canvas.classList.add('caliper-dragging');
+          canvas.setPointerCapture(e.pointerId);
+          setCaliperState(activeLeg, sec);
+          onMoveCallback();
+          e.preventDefault();
+        }
+      });
+
+      canvas.addEventListener('pointermove', (e) => {
+        if (!activeLeg) return;
+        const sec = xToSec(e.clientX);
+        setCaliperState(activeLeg, sec);
+        onMoveCallback();
+      });
+
+      const stopDrag = () => {
+        if (activeLeg) {
+          activeLeg = null;
+          canvas.classList.remove('caliper-dragging');
+        }
+      };
+      canvas.addEventListener('pointerup', stopDrag);
+      canvas.addEventListener('pointercancel', stopDrag);
+    }
+
+    // Optional Web Audio QRS Monitor Beep
+    let audioCtx = null;
+    let lastBeepBeatTime = -1;
+    function playMonitorBeep(freq = 880) {
+      if (!state.audioBeep) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0008, audioCtx.currentTime + 0.065);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.07);
+      } catch {}
+    }
+
+    function initRhythmModule() {
+      const groups = ['Sinus Rhythms', 'Atrial & SVT', 'AV Conduction Blocks', 'Ventricular & Arrest'];
+      const listEl = document.getElementById('rhythmListContainer');
+      listEl.innerHTML = groups.map(g => {
+        const items = RHYTHM_CATALOG.filter(r => r.group === g);
+        return `
+          <div class="space-y-1">
+            <div class="text-xs font-bold text-[var(--muted-foreground)] px-1 pt-1">${g}</div>
+            ${items.map(r => `
+              <button type="button" data-rid="${r.id}" class="w-full text-left px-2.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs transition ${state.selectedRhythmId === r.id ? 'pill-active' : 'hover:opacity-90'}">
+                <div class="font-semibold leading-snug">${r.name}</div>
+                <div class="opacity-80 text-xs">${r.tag}${r.fixedBpm ? '' : ` · ~${r.defBpm} BPM`}</div>
+              </button>
+            `).join('')}
+          </div>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const meta = RHYTHM_CATALOG.find(r => r.id === btn.dataset.rid);
+          if (!meta) return;
+          state.selectedRhythmId = meta.id;
+          state.rhythmBpm = meta.defBpm;
+          rebuildActiveRhythm();
+          initRhythmModule();
+        });
+      });
+
+      rebuildActiveRhythm();
+    }
+
+    function rebuildActiveRhythm() {
+      const meta = RHYTHM_CATALOG.find(r => r.id === state.selectedRhythmId) || RHYTHM_CATALOG[0];
+      activeSchedule = buildRhythmSchedule(meta.id, state.rhythmBpm);
+      if (!normalRefSchedule) normalRefSchedule = buildRhythmSchedule('nsr', 75);
+
+      document.getElementById('rhythmTitle').textContent = meta.name;
+      document.getElementById('rhythmSubtitle').textContent = meta.subtitle;
+      const tagEl = document.getElementById('rhythmTagBadge');
+      tagEl.textContent = meta.tag;
+      const isEmerg = meta.tag.includes('EMERGENCY') || meta.tag.includes('ARREST') || meta.tag.includes('Alert');
+      tagEl.style.background = isEmerg ? 'var(--error)' : 'var(--secondary)';
+      tagEl.style.color = isEmerg ? '#ffffff' : 'var(--secondary-foreground)';
+
+      const bpmOut = document.getElementById('rhythmLiveBpmReadout');
+      bpmOut.textContent = meta.fixedBpm ? '0 / ---' : String(activeSchedule.bpm);
+      bpmOut.style.color = isEmerg ? 'var(--error)' : 'var(--success)';
+
+      const sliderWrap = document.getElementById('rhythmBpmControlWrap');
+      const slider = document.getElementById('rhythmBpmSlider');
+      if (meta.fixedBpm) {
+        sliderWrap.classList.add('hidden');
+      } else {
+        sliderWrap.classList.remove('hidden');
+        slider.min = meta.minBpm;
+        slider.max = meta.maxBpm;
+        slider.value = state.rhythmBpm;
+        document.getElementById('rhythmBpmSliderLabel').textContent = `${activeSchedule.bpm} BPM`;
+      }
+
+      document.getElementById('rhythmBreakdownCard').innerHTML = `
+        <div class="font-bold text-sm">Systematic 5-Step Interpretation — ${meta.name}</div>
+        <div class="grid grid-cols-1 sm:grid-cols-5 gap-2">
+          <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)]"><div class="font-bold">1. Rate</div><div class="text-[var(--muted-foreground)] mt-0.5">${meta.step1}</div></div>
+          <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)]"><div class="font-bold">2. Rhythm</div><div class="text-[var(--muted-foreground)] mt-0.5">${meta.step2}</div></div>
+          <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)]"><div class="font-bold">3. P-Waves</div><div class="text-[var(--muted-foreground)] mt-0.5">${meta.step3}</div></div>
+          <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)]"><div class="font-bold">4. PR Interval</div><div class="text-[var(--muted-foreground)] mt-0.5">${meta.step4}</div></div>
+          <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)]"><div class="font-bold">5. QRS Complex</div><div class="text-[var(--muted-foreground)] mt-0.5">${meta.step5}</div></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)]">
+            <div class="font-bold mb-0.5">Electrical Mechanism</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">${meta.mechanism}</p>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--card-border)] bg-[var(--content)]">
+            <div class="font-bold mb-0.5">Clinical Priority &amp; Action</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">${meta.action}</p>
+          </div>
+        </div>
+      `;
+
+      renderRhythmLabCanvases();
+    }
+
+    function renderRhythmLabCanvases() {
+      if (!activeSchedule) return;
+      const splitWrap = document.getElementById('rhythmNormalSplitWrap');
+      if (state.compareNormalSplit) {
+        splitWrap.classList.remove('hidden');
+        renderSixSecStripCanvas('rhythmNormalRefCanvas', 115, normalRefSchedule, state.rhythmTimeOffset, { showLabels: false });
+      } else {
+        splitWrap.classList.add('hidden');
+      }
+
+      renderSixSecStripCanvas('rhythmMainCanvas', 190, activeSchedule, state.rhythmTimeOffset, {
+        showLabels: state.showWaveLabels,
+        calipers: state.calipersOn,
+        c1Sec: state.caliper1Sec,
+        c2Sec: state.caliper2Sec
+      });
+
+      document.getElementById('caliperReadoutInline').textContent = state.calipersOn
+        ? formatCaliperReadout(state.caliper1Sec, state.caliper2Sec)
+        : '';
+    }
+
+    // =========================================================================
+    // 7. MODULE 5: 3-MODE PRACTICE QUIZZES & STRIP DRILLS
+    // =========================================================================
+    let quizTimeOffset = 10.0;
+
+    function shuffleArray(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function generateNewQuizCase() {
+      state.quizSubmitted = false;
+      state.quizGuidedAnswers = { rate: null, rhythm: null, qrs: null, dx: null };
+      document.getElementById('quizFeedbackArea').classList.add('hidden');
+
+      if (state.quizMode === 'pathology') {
+        state.quizCalipersOn = false;
+        document.getElementById('quizCaliperBtn').classList.add('hidden');
+        document.getElementById('quizPauseBtn').classList.add('hidden');
+        document.getElementById('quizCaliperReadout').classList.add('hidden');
+        document.getElementById('quizPromptHeader').textContent =
+          'Inspect this magnified Lead II beat—which Pathologic Anomaly is present?';
+
+        const target = PATHOLOGY_CATALOG[Math.floor(Math.random() * PATHOLOGY_CATALOG.length)];
+        // Prefer same-category + plausible clinical distractors
+        const sameCat = PATHOLOGY_CATALOG.filter(p => p.id !== target.id && p.cat === target.cat);
+        const otherCat = shuffleArray(PATHOLOGY_CATALOG.filter(p => p.id !== target.id && p.cat !== target.cat));
+        const distractors = shuffleArray([...sameCat, ...otherCat]).slice(0, 3);
+        const options = shuffleArray([target, ...distractors]);
+        state.quizQuestion = { type: 'pathology', target, options };
+      } else {
+        document.getElementById('quizCaliperBtn').classList.remove('hidden');
+        document.getElementById('quizPauseBtn').classList.remove('hidden');
+        document.getElementById('quizPromptHeader').textContent =
+          state.quizMode === 'guided'
+            ? 'Walk through Rate → Rhythm → QRS Width → Rhythm Diagnosis (use Calipers if helpful!):'
+            : 'Rapid Strip Recognition — Identify this 6-second Lead II rhythm:';
+
+        const target = RHYTHM_CATALOG[Math.floor(Math.random() * RHYTHM_CATALOG.length)];
+        const bpm = target.fixedBpm
+          ? 0
+          : Math.round(target.minBpm + Math.random() * (target.maxBpm - target.minBpm));
+        const sched = buildRhythmSchedule(target.id, bpm);
+
+        // Compute true Step-1 rate bucket from actual generated BPM
+        let rateClass = 'none';
+        if (!target.fixedBpm) {
+          if (sched.bpm < 60) rateClass = 'slow';
+          else if (sched.bpm <= 100) rateClass = 'normal';
+          else rateClass = 'fast';
+        }
+
+        const distractors = shuffleArray(RHYTHM_CATALOG.filter(r => r.id !== target.id)).slice(0, 3);
+        const options = shuffleArray([target, ...distractors]);
+        state.quizQuestion = {
+          type: 'rhythm',
+          target,
+          sched,
+          rateClass,
+          rhythmClass: target.rhythmType,
+          qrsClass: target.qrsType,
+          options
+        };
+      }
+
+      renderQuizCanvas();
+      renderQuizInteractionUI();
+      updateQuizScoreHeader();
+    }
+
+    function updateQuizScoreHeader() {
+      document.getElementById('quizScoreText').textContent = `${state.quizScore} / ${state.quizTotal}`;
+      document.getElementById('quizStreakText').textContent = String(state.quizStreak);
+      document.getElementById('quizCaliperBtn').textContent = `Calipers: ${state.quizCalipersOn ? 'ON' : 'OFF'}`;
+      document.getElementById('quizCaliperBtn').classList.toggle('pill-active', state.quizCalipersOn);
+    }
+
+    function renderQuizCanvas() {
+      const q = state.quizQuestion;
+      if (!q) return;
+
+      if (q.type === 'pathology') {
+        // After submission, superimpose Normal Ghost Counterpart + highlight zone so learner sees exact deviation!
+        const mode = state.quizSubmitted ? 'overlay' : 'abnormal_clean';
+        const canvas = document.getElementById('quizCanvas');
+        if (!canvas) return;
+        if (mode === 'overlay') {
+          drawSinglePathComparisonCanvas('quizCanvas', 190, 'overlay', q.target);
+        } else {
+          // Clean unlabeled beat on ECG grid without giving away the answer label!
+          const { ctx, w, h } = setupHiDPICanvas(canvas, 190);
+          const totalSec = 0.80;
+          const pxPerMm = Math.min(w / (totalSec * 25), 11);
+          const baselineY = h * 0.66;
+          const pxPerMv = 10 * pxPerMm * 0.80;
+          drawEcgGrid(ctx, w, h, pxPerMm, state.monitorMode, 0, baselineY);
+          // Repeat 2 beats smoothly across wide quiz canvas for realistic visual context
+          ctx.save();
+          ctx.strokeStyle = state.monitorMode ? '#4ade80' : '#111827';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          const totalSpanSec = w / (25 * pxPerMm);
+          const cycle = 0.82;
+          for (let px = 0; px <= w; px += 1.5) {
+            const t = (px / w) * totalSpanSec;
+            const localT = t % cycle;
+            const mv = samplePathologyBeat(q.target.id, localT);
+            const y = baselineY - mv * pxPerMv;
+            if (px === 0) ctx.moveTo(px, y); else ctx.lineTo(px, y);
+          }
+          ctx.stroke();
+          ctx.restore();
+        }
+        return;
+      }
+
+      // Rhythm strip quiz
+      renderSixSecStripCanvas('quizCanvas', 190, q.sched, quizTimeOffset, {
+        showLabels: state.quizSubmitted, // Reveal P / QRS / T / Drop / PVC labels right after submitting!
+        calipers: state.quizCalipersOn,
+        c1Sec: state.quizC1,
+        c2Sec: state.quizC2
+      });
+
+      const calOut = document.getElementById('quizCaliperReadout');
+      if (state.quizCalipersOn) {
+        calOut.classList.remove('hidden');
+        calOut.textContent = formatCaliperReadout(state.quizC1, state.quizC2);
+      } else {
+        calOut.classList.add('hidden');
+      }
+    }
+
+    function renderQuizInteractionUI() {
+      const q = state.quizQuestion;
+      const area = document.getElementById('quizInteractionArea');
+      if (!q || !area) return;
+
+      if (state.quizMode === 'guided' && q.type === 'rhythm') {
+        const ga = state.quizGuidedAnswers;
+        const rateOpts = [
+          { id: 'slow', label: 'Slow (<60 BPM)' },
+          { id: 'normal', label: 'Normal (60–100)' },
+          { id: 'fast', label: 'Fast (>100 BPM)' },
+          { id: 'none', label: 'No Pulse / 0' }
+        ];
+        const rhyOpts = [
+          { id: 'regular', label: 'Regular R–R' },
+          { id: 'irregular', label: 'Irregular / Grouped' },
+          { id: 'none', label: 'Chaotic / Absent' }
+        ];
+        const qrsOpts = [
+          { id: 'narrow', label: 'Narrow (<0.12 s)' },
+          { id: 'wide', label: 'Wide (≥0.12 s)' },
+          { id: 'none', label: 'No QRS' }
+        ];
+
+        const canSubmit = ga.rate && ga.rhythm && ga.qrs && ga.dx && !state.quizSubmitted;
+
+        area.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1.5">
+              <div class="font-bold">Step A: Rate Category</div>
+              <div class="flex flex-wrap gap-1">
+                ${rateOpts.map(o => `<button type="button" data-gfield="rate" data-gval="${o.id}" class="gstep-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] ${ga.rate === o.id ? 'pill-active' : ''}">${o.label}</button>`).join('')}
+              </div>
+            </div>
+            <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1.5">
+              <div class="font-bold">Step B: Rhythm Regularity</div>
+              <div class="flex flex-wrap gap-1">
+                ${rhyOpts.map(o => `<button type="button" data-gfield="rhythm" data-gval="${o.id}" class="gstep-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] ${ga.rhythm === o.id ? 'pill-active' : ''}">${o.label}</button>`).join('')}
+              </div>
+            </div>
+            <div class="p-2.5 rounded-lg border border-[var(--card-border)] bg-[var(--content)] space-y-1.5">
+              <div class="font-bold">Step C: QRS Complex Width</div>
+              <div class="flex flex-wrap gap-1">
+                ${qrsOpts.map(o => `<button type="button" data-gfield="qrs" data-gval="${o.id}" class="gstep-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] ${ga.qrs === o.id ? 'pill-active' : ''}">${o.label}</button>`).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-1.5 pt-1">
+            <div class="text-xs font-bold">Step D: Select Final Rhythm Interpretation</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              ${q.options.map((opt, idx) => `
+                <button type="button" data-gfield="dx" data-gval="${opt.id}" class="gstep-btn p-2.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-left font-semibold ${ga.dx === opt.id ? 'pill-active' : ''}">
+                  ${String.fromCharCode(65 + idx)}. ${opt.name}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 pt-1">
+            <button id="guidedSubmitBtn" type="button" ${canSubmit ? '' : 'disabled'} class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-bold disabled:opacity-40">
+              Check 5-Step Interpretation
+            </button>
+          </div>
+        `;
+
+        area.querySelectorAll('.gstep-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (state.quizSubmitted) return;
+            state.quizGuidedAnswers[btn.dataset.gfield] = btn.dataset.gval;
+            renderQuizInteractionUI();
+          });
+        });
+
+        const sub = document.getElementById('guidedSubmitBtn');
+        if (sub) sub.addEventListener('click', evaluateGuidedSubmission);
+        return;
+      }
+
+      // Rapid Strip Drill OR Pathology Spotter (4 direct choices)
+      area.innerHTML = `
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm">
+          ${q.options.map((opt, idx) => `
+            <button type="button" data-optid="${opt.id}" class="rapid-opt-btn p-3 rounded-lg border border-[var(--border)] bg-[var(--content)] text-left font-semibold hover:opacity-90 transition">
+              ${String.fromCharCode(65 + idx)}. ${opt.name}
+            </button>
+          `).join('')}
+        </div>
+      `;
+
+      area.querySelectorAll('.rapid-opt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (state.quizSubmitted) return;
+          evaluateDirectChoice(btn.dataset.optid);
+        });
+      });
+    }
+
+    function evaluateGuidedSubmission() {
+      const q = state.quizQuestion;
+      const ga = state.quizGuidedAnswers;
+      state.quizSubmitted = true;
+      state.quizTotal += 1;
+
+      const rateOk = ga.rate === q.rateClass;
+      const rhyOk = ga.rhythm === q.rhythmClass;
+      const qrsOk = ga.qrs === q.qrsClass;
+      const dxOk = ga.dx === q.target.id;
+
+      if (dxOk) {
+        state.quizScore += 1;
+        state.quizStreak += 1;
+      } else {
+        state.quizStreak = 0;
+      }
+      persistProgress();
+      updateQuizScoreHeader();
+      renderQuizCanvas();
+
+      const fb = document.getElementById('quizFeedbackArea');
+      fb.classList.remove('hidden');
+      fb.innerHTML = `
+        <div class="text-sm font-bold" style="color:${dxOk ? 'var(--success)' : 'var(--error)'}">
+          ${dxOk ? '✓ Spot On!' : `✕ Correct Diagnosis: ${q.target.name}`}
+        </div>
+        <div class="flex flex-wrap gap-2 font-mono text-xs">
+          <span>Rate: <strong>${rateOk ? '✓' : '✕'} (${q.sched.bpm || 0} BPM)</strong></span>
+          <span>· Rhythm: <strong>${rhyOk ? '✓' : '✕'} (${q.rhythmClass})</strong></span>
+          <span>· QRS: <strong>${qrsOk ? '✓' : '✕'} (${q.qrsClass})</strong></span>
+        </div>
+        <p class="text-[var(--muted-foreground)] leading-relaxed">
+          <strong class="text-[var(--foreground)]">Key Clues (now annotated on the strip above):</strong>
+          P-waves: ${q.target.step3} · PR: ${q.target.step4} · Clinical Action: ${q.target.action}
+        </p>
+      `;
+    }
+
+    function evaluateDirectChoice(pickedId) {
+      const q = state.quizQuestion;
+      state.quizSubmitted = true;
+      state.quizTotal += 1;
+      const ok = pickedId === q.target.id;
+      if (ok) {
+        state.quizScore += 1;
+        state.quizStreak += 1;
+      } else {
+        state.quizStreak = 0;
+      }
+      persistProgress();
+      updateQuizScoreHeader();
+      renderQuizCanvas();
+
+      const fb = document.getElementById('quizFeedbackArea');
+      fb.classList.remove('hidden');
+
+      if (q.type === 'pathology') {
+        fb.innerHTML = `
+          <div class="text-sm font-bold" style="color:${ok ? 'var(--success)' : 'var(--error)'}">
+            ${ok ? `✓ Correct — ${q.target.name}` : `✕ That pattern is ${q.target.name}`}
+          </div>
+          <p class="text-[var(--foreground)] leading-relaxed">
+            <strong>Look at the Ghost Overlay above:</strong> The dashed trace shows the Normal Counterpart (${q.target.normalMetric}) directly behind ${q.target.abnMetric}.
+          </p>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">
+            <strong>Criteria:</strong> ${q.target.criteria} · <strong>Pearl:</strong> ${q.target.dontConfuse}
+          </p>
+        `;
+      } else {
+        fb.innerHTML = `
+          <div class="text-sm font-bold" style="color:${ok ? 'var(--success)' : 'var(--error)'}">
+            ${ok ? `✓ Correct — ${q.target.name} (${q.sched.bpm || 0} BPM)` : `✕ Correct Answer: ${q.target.name} (${q.sched.bpm || 0} BPM)`}
+          </div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">
+            <strong class="text-[var(--foreground)]">5-Step Summary:</strong> Rhythm: ${q.target.step2} · P-Waves: ${q.target.step3} · PR: ${q.target.step4} · QRS: ${q.target.step5}.
+          </p>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">
+            <strong class="text-[var(--foreground)]">Clinical Priority:</strong> ${q.target.action}
+          </p>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // 8. MASTERY BADGE, EVENT WIRING, RESIZE & UNIFIED ANIMATION LOOP
+    // =========================================================================
+    function updateMasteryBadge() {
+      const stepsDone = Object.keys(state.completedSteps).filter(k => state.completedSteps[k]).length; // max 5
+      const pathDone = Object.keys(state.reviewedPathology).filter(k => state.reviewedPathology[k]).length; // max 21
+      const quizPts = Math.min(14, state.quizScore); // max 14 points for 14 correct drills
+      const pct = Math.min(100, Math.round(((stepsDone + pathDone + quizPts) / 40) * 100));
+      const el = document.getElementById('globalMasteryText');
+      if (el) el.textContent = `${pct}%`;
+    }
+
+    function switchTab(tabId) {
+      state.activeTab = tabId;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.setAttribute('aria-selected', btn.dataset.tab === tabId ? 'true' : 'false');
+      });
+      ['basics', 'steps', 'pathology', 'rhythm', 'quiz'].forEach(id => {
+        const panel = document.getElementById(`panel-${id}`);
+        if (panel) panel.classList.toggle('hidden', id !== tabId);
+      });
+      redrawVisibleTab();
+    }
+
+    function redrawVisibleTab() {
+      if (state.activeTab === 'basics') {
+        renderSingleBeatExplorer();
+        renderRulerExplorer();
+      } else if (state.activeTab === 'steps') {
+        renderStepsModule();
+      } else if (state.activeTab === 'pathology') {
+        renderPathologyDetail();
+      } else if (state.activeTab === 'rhythm') {
+        renderRhythmLabCanvases();
+      } else if (state.activeTab === 'quiz') {
+        renderQuizCanvas();
+      }
+    }
+
+    function detectEffectiveTheme() {
+      if (state.uiTheme === 'dark' || state.uiTheme === 'light') return state.uiTheme;
+      if (document.documentElement.classList.contains('dark')) return 'dark';
+      if (document.documentElement.classList.contains('light')) return 'light';
+      try {
+        const bg = getComputedStyle(document.body).backgroundColor || '';
+        const m = bg.match(/(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+        if (m) {
+          const lum = 0.2126 * Number(m[1]) + 0.7152 * Number(m[2]) + 0.0722 * Number(m[3]);
+          if (lum < 110) return 'dark';
+          if (lum > 140) return 'light';
+        }
+      } catch {}
+      return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+    }
+
+    function syncThemeControls() {
+      if (state.uiTheme === 'dark' || state.uiTheme === 'light') {
+        document.body.setAttribute('data-theme', state.uiTheme);
+      }
+      const eff = detectEffectiveTheme();
+      const isDark = eff === 'dark';
+      document.getElementById('uiThemeIconSun').classList.toggle('hidden', !isDark);
+      document.getElementById('uiThemeIconMoon').classList.toggle('hidden', isDark);
+      document.getElementById('uiThemeLabel').textContent = isDark ? 'Theme: Dark' : 'Theme: Light';
+    }
+
+    function bindGlobalEvents() {
+      // Tab buttons
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      // Global UI Light / Dark Theme toggle
+      document.getElementById('uiThemeToggle').addEventListener('click', () => {
+        const current = detectEffectiveTheme();
+        state.uiTheme = current === 'dark' ? 'light' : 'dark';
+        syncThemeControls();
+        persistProgress();
+        redrawVisibleTab();
+      });
+
+      // Global Paper vs. Bedside Monitor toggle
+      document.getElementById('globalDisplayToggle').addEventListener('click', () => {
+        state.monitorMode = !state.monitorMode;
+        document.getElementById('globalDisplayDot').style.background = state.monitorMode ? '#22c55e' : '#e11d48';
+        document.getElementById('globalDisplayLabel').textContent = state.monitorMode
+          ? 'Strip: Bedside Monitor'
+          : 'Strip: Pink ECG Paper';
+        redrawVisibleTab();
+      });
+
+      // Module 1 controls
+      document.getElementById('beatPlayBtn').addEventListener('click', (e) => {
+        state.beatPlaying = !state.beatPlaying;
+        e.currentTarget.textContent = state.beatPlaying ? 'Pause' : 'Play';
+      });
+      document.getElementById('beatSpeedBtn').addEventListener('click', (e) => {
+        state.beatSlow = !state.beatSlow;
+        e.currentTarget.textContent = state.beatSlow ? '0.3× Slow' : '1.0× Real';
+      });
+      document.getElementById('beatScrub').addEventListener('input', (e) => {
+        state.beatPlaying = false;
+        document.getElementById('beatPlayBtn').textContent = 'Play';
+        state.beatPhase = Number(e.target.value) / 100;
+        renderSingleBeatExplorer();
+      });
+      document.getElementById('rulerBoxesSlider').addEventListener('input', (e) => {
+        state.rulerSmallBoxes = Number(e.target.value);
+        renderRulerExplorer();
+      });
+
+      // Module 3 controls
+      document.getElementById('pathSearchInput').addEventListener('input', (e) => {
+        state.pathSearch = e.target.value;
+        renderPathologyList();
+        renderPathologyDetail();
+      });
+      document.getElementById('pathModeSideBtn').addEventListener('click', () => {
+        state.pathCompareMode = 'side';
+        renderPathologyDetail();
+      });
+      document.getElementById('pathModeOverlayBtn').addEventListener('click', () => {
+        state.pathCompareMode = 'overlay';
+        renderPathologyDetail();
+      });
+      document.getElementById('pathMarkReviewedBtn').addEventListener('click', () => {
+        state.reviewedPathology[state.selectedPathId] = !state.reviewedPathology[state.selectedPathId];
+        persistProgress();
+        renderPathologyList();
+        renderPathologyDetail();
+      });
+      document.querySelectorAll('.hk-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.hyperKStage = Number(btn.dataset.hk);
+          renderPathologyDetail();
+        });
+      });
+
+      // Module 4 controls
+      document.getElementById('rhythmPlayBtn').addEventListener('click', (e) => {
+        state.rhythmPlaying = !state.rhythmPlaying;
+        e.currentTarget.textContent = state.rhythmPlaying ? 'Pause Strip' : 'Play Strip';
+      });
+      document.getElementById('rhythmCaliperBtn').addEventListener('click', (e) => {
+        state.calipersOn = !state.calipersOn;
+        if (state.calipersOn) {
+          state.rhythmPlaying = false;
+          document.getElementById('rhythmPlayBtn').textContent = 'Play Strip';
+        }
+        e.currentTarget.textContent = `Digital Calipers: ${state.calipersOn ? 'ON' : 'OFF'}`;
+        e.currentTarget.classList.toggle('pill-active', state.calipersOn);
+        renderRhythmLabCanvases();
+      });
+      document.getElementById('rhythmLabelsBtn').addEventListener('click', (e) => {
+        state.showWaveLabels = !state.showWaveLabels;
+        e.currentTarget.textContent = `Wave Labels: ${state.showWaveLabels ? 'ON' : 'OFF'}`;
+        e.currentTarget.classList.toggle('pill-active', state.showWaveLabels);
+        renderRhythmLabCanvases();
+      });
+      document.getElementById('rhythmCompareNormalBtn').addEventListener('click', (e) => {
+        state.compareNormalSplit = !state.compareNormalSplit;
+        e.currentTarget.classList.toggle('pill-active', state.compareNormalSplit);
+        renderRhythmLabCanvases();
+      });
+      document.getElementById('rhythmAudioBtn').addEventListener('click', (e) => {
+        state.audioBeep = !state.audioBeep;
+        e.currentTarget.textContent = state.audioBeep ? 'Beep: ON' : 'Beep: Muted';
+        e.currentTarget.classList.toggle('pill-active', state.audioBeep);
+        if (state.audioBeep) playMonitorBeep(880);
+      });
+      document.getElementById('rhythmBpmSlider').addEventListener('input', (e) => {
+        state.rhythmBpm = Number(e.target.value);
+        rebuildActiveRhythm();
+      });
+
+      attachCaliperDragEvents(
+        'rhythmMainCanvas',
+        () => ({ enabled: state.calipersOn, c1: state.caliper1Sec, c2: state.caliper2Sec }),
+        (leg, val) => { if (leg === 1) state.caliper1Sec = val; else state.caliper2Sec = val; },
+        renderRhythmLabCanvases
+      );
+
+      // Module 5 controls
+      document.querySelectorAll('.qmode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.quizMode = btn.dataset.qmode;
+          document.querySelectorAll('.qmode-btn').forEach(b => b.classList.toggle('pill-active', b.dataset.qmode === state.quizMode));
+          generateNewQuizCase();
+        });
+      });
+      document.getElementById('quizPauseBtn').addEventListener('click', () => {
+        state.quizPaused = !state.quizPaused;
+      });
+      document.getElementById('quizCaliperBtn').addEventListener('click', () => {
+        state.quizCalipersOn = !state.quizCalipersOn;
+        if (state.quizCalipersOn) state.quizPaused = true;
+        updateQuizScoreHeader();
+        renderQuizCanvas();
+      });
+      document.getElementById('quizNextBtn').addEventListener('click', generateNewQuizCase);
+
+      attachCaliperDragEvents(
+        'quizCanvas',
+        () => ({ enabled: state.quizCalipersOn, c1: state.quizC1, c2: state.quizC2 }),
+        (leg, val) => { if (leg === 1) state.quizC1 = val; else state.quizC2 = val; },
+        renderQuizCanvas
+      );
+
+      // Responsive & live host theme-switch redraws
+      window.addEventListener('resize', redrawVisibleTab);
+      window.addEventListener('themechange', () => {
+        syncThemeControls();
+        redrawVisibleTab();
+      });
+    }
+
+    // Unified 60fps animation loop (only renders active animated canvases)
+    let prevTs = performance.now();
+    function tick(now) {
+      const dt = Math.min(0.08, (now - prevTs) / 1000);
+      prevTs = now;
+
+      if (state.activeTab === 'basics' && state.beatPlaying) {
+        const speed = state.beatSlow ? 0.30 : 1.0;
+        state.beatPhase = (state.beatPhase + (dt * speed) / 0.80) % 1.0;
+        document.getElementById('beatScrub').value = Math.round(state.beatPhase * 100);
+        renderSingleBeatExplorer();
+      } else if (state.activeTab === 'rhythm' && state.rhythmPlaying) {
+        const prevEdge = state.rhythmTimeOffset + 5.85;
+        state.rhythmTimeOffset += dt;
+        if (state.rhythmTimeOffset > 110) state.rhythmTimeOffset = 10.0;
+        const newEdge = state.rhythmTimeOffset + 5.85;
+
+        // Trigger QRS beep if a non-dropped QRS crossed the right sweep edge
+        if (state.audioBeep && activeSchedule && activeSchedule.beats.length) {
+          for (let i = 0; i < activeSchedule.beats.length; i++) {
+            const bt = activeSchedule.beats[i];
+            if (!bt.droppedQrs && bt.t > prevEdge && bt.t <= newEdge && bt.t !== lastBeepBeatTime) {
+              lastBeepBeatTime = bt.t;
+              playMonitorBeep(bt.kind === 'pvc' || bt.kind === 'vtach' ? 620 : 880);
+              break;
+            }
+          }
+        }
+        renderRhythmLabCanvases();
+      } else if (state.activeTab === 'quiz' && !state.quizPaused && state.quizQuestion && state.quizQuestion.type === 'rhythm') {
+        quizTimeOffset += dt;
+        if (quizTimeOffset > 110) quizTimeOffset = 10.0;
+        renderQuizCanvas();
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    // Boot platform
+    syncThemeControls();
+    initBasicsModule();
+    initPathologyModule();
+    initRhythmModule();
+    generateNewQuizCase();
+    updateMasteryBadge();
+    bindGlobalEvents();
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>
